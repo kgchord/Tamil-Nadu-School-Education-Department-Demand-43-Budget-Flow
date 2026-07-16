@@ -1,0 +1,641 @@
+demand_no,department_code,department_name,major_head,major_head_name,sub_major_head,sub_major_name,minor_head,minor_head_name,scheme_type,detailed_head,dp_code,accounts_amount,budget_estimate_py,revised_estimate_py,budget_amount,page_number
+43,01,School Education Department - Secretariat,2251,,00,,090,Secretariat,STATE_EXPENDITURE,Salaries,2251 00 090 AX 30100,72535,82153,78690,81743,17
+43,01,School Education Department - Secretariat,2251,,00,,090,Secretariat,STATE_EXPENDITURE,Dearness Allowance,2251 00 090 AX 30300,10567,16347,15525,26552,17
+43,01,School Education Department - Secretariat,2251,,00,,090,Secretariat,STATE_EXPENDITURE,Travel Expenses,2251 00 090 AX 30400,3,120,65,120,17
+43,01,School Education Department - Secretariat,2251,,00,,090,Secretariat,STATE_EXPENDITURE,Office Expenses,2251 00 090 AX 30500,389,585,585,585,17
+43,01,School Education Department - Secretariat,2251,,00,,090,Secretariat,STATE_EXPENDITURE,Grants-in-Aid,2251 00 090 AX 30900,0,1,1,1,17
+43,01,School Education Department - Secretariat,2251,,00,,090,Secretariat,STATE_EXPENDITURE,Motor Vehicles,2251 00 090 AX 32100,1,4,4,4,17
+43,01,School Education Department - Secretariat,2251,,00,,090,Secretariat,STATE_EXPENDITURE,Payments for,2251 00 090 AX 33300,2999,3002,3512,3202,18
+43,01,School Education Department - Secretariat,2251,,00,,090,Secretariat,STATE_EXPENDITURE,"Petroleum, Oil and",2251 00 090 AX 34500,227,250,350,350,18
+43,01,School Education Department - Secretariat,2251,,00,,090,Secretariat,STATE_EXPENDITURE,Festival Advances,2251 00 090 AX 34900,38,0,0,0,18
+43,01,School Education Department - Secretariat,2251,,00,,090,Secretariat,STATE_EXPENDITURE,Prizes and Awards,2251 00 090 AX 35900,4,6,6,6,18
+43,01,School Education Department - Secretariat,2251,,00,,090,Secretariat,STATE_EXPENDITURE,Computer and,2251 00 090 AX 37600,415,421,421,421,18
+43,01,School Education Department - Secretariat,2251,,00,,090,Secretariat,STATE_EXPENDITURE,Deduct-Recoveries,2251 00 090 AX 37700,0,0,-25863,0,18
+43,01,School Education Department - Secretariat,7610,LOANS TO GOVERNMENT SERVANTS ETC.,00,,201,House Building Advances,STATE_EXPENDITURE,Outgo,7610 00 201 BH 50200,0,2950,6300,4000,19
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,001,Direction and Administration,STATE_EXPENDITURE,Salaries,2202 01 001 AA 30100,45068,59888,60054,59988,26
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,001,Direction and Administration,STATE_EXPENDITURE,Dearness Allowance,2202 01 001 AA 30300,6748,12040,12040,20590,26
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,001,Direction and Administration,STATE_EXPENDITURE,Travel Expenses,2202 01 001 AA 30400,51,829,605,1066,26
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,001,Direction and Administration,STATE_EXPENDITURE,Office Expenses,2202 01 001 AA 30500,622,1287,1274,1398,26
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,001,Direction and Administration,STATE_EXPENDITURE,Motor Vehicles,2202 01 001 AA 32100,31,42,42,42,26
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,001,Direction and Administration,STATE_EXPENDITURE,Interest,2202 01 001 AA 32500,0,1,1,1,27
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,001,Direction and Administration,STATE_EXPENDITURE,Payments for,2202 01 001 AA 33300,1930,2460,2710,2710,27
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,001,Direction and Administration,STATE_EXPENDITURE,"Petroleum, Oil and",2202 01 001 AA 34500,327,446,500,500,27
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,001,Direction and Administration,STATE_EXPENDITURE,Festival Advances,2202 01 001 AA 34900,-270,0,0,0,27
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,001,Direction and Administration,STATE_EXPENDITURE,Prizes and Awards,2202 01 001 AA 35900,0,12,7,8,27
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,001,Direction and Administration,STATE_EXPENDITURE,Computer and,2202 01 001 AA 37600,235,320,366,316,27
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,001,Direction and Administration,STATE_EXPENDITURE,Salaries,2202 01 001 AB 30100,1167,1772,1839,1839,27
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,001,Direction and Administration,STATE_EXPENDITURE,Dearness Allowance,2202 01 001 AB 30300,175,353,367,627,27
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,001,Direction and Administration,STATE_EXPENDITURE,Salaries,2202 01 001 AC 30100,7269,7318,7360,7360,27
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,001,Direction and Administration,STATE_EXPENDITURE,Dearness Allowance,2202 01 001 AC 30300,1155,1534,1533,2622,28
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,001,Direction and Administration,STATE_EXPENDITURE,Travel Expenses,2202 01 001 AC 30400,318,423,247,494,28
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,001,Direction and Administration,STATE_EXPENDITURE,Festival Advances,2202 01 001 AC 34900,2,0,0,0,28
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,001,Direction and Administration,STATE_CENTRE,Maintenance,2202 01 001 UA 31800,0,1,1,0,28
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,001,Direction and Administration,STATE_CENTRE,Maintenance,2202 01 001 UB 31800,0,1,1,0,28
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,101,Government Primary Schools,STATE_EXPENDITURE,Salaries,2202 01 101 AA 30100,4823380,5062879,5062790,5061687,28
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,101,Government Primary Schools,STATE_EXPENDITURE,Wages,2202 01 101 AA 30200,115,405,500,500,29
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,101,Government Primary Schools,STATE_EXPENDITURE,Dearness Allowance,2202 01 101 AA 30300,739720,1039236,1039235,1777323,29
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,101,Government Primary Schools,STATE_EXPENDITURE,Travel Expenses,2202 01 101 AA 30400,1,73,83,72,29
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,101,Government Primary Schools,STATE_EXPENDITURE,Office Expenses,2202 01 101 AA 30500,132,291,253,300,29
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,101,Government Primary Schools,STATE_EXPENDITURE,Festival Advances,2202 01 101 AA 34900,-6309,0,0,0,29
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,101,Government Primary Schools,STATE_EXPENDITURE,Prizes and Awards,2202 01 101 AA 35900,0,12,7,8,29
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,101,Government Primary Schools,STATE_EXPENDITURE,Salaries,2202 01 101 AB 30100,1299005,1399025,1398977,1398157,29
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,101,Government Primary Schools,STATE_EXPENDITURE,Wages,2202 01 101 AB 30200,233,189,224,224,29
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,101,Government Primary Schools,STATE_EXPENDITURE,Dearness Allowance,2202 01 101 AB 30300,210230,300181,300181,513376,29
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,101,Government Primary Schools,STATE_EXPENDITURE,Travel Expenses,2202 01 101 AB 30400,0,10,8,15,30
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,101,Government Primary Schools,STATE_EXPENDITURE,Office Expenses,2202 01 101 AB 30500,1007,1009,2122,2122,30
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,101,Government Primary Schools,STATE_EXPENDITURE,Festival Advances,2202 01 101 AB 34900,-490,0,0,0,30
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,101,Government Primary Schools,STATE_EXPENDITURE,Prizes and Awards,2202 01 101 AB 35900,6,90,55,54,30
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,101,Government Primary Schools,STATE_EXPENDITURE,Lands Charged,2202 01 101 AB 36400,0,1,1,1,30
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,101,Government Primary Schools,STATE_EXPENDITURE,Salaries,2202 01 101 AC 30100,55193801,56078788,56078324,59247244,30
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,101,Government Primary Schools,STATE_EXPENDITURE,Wages,2202 01 101 AC 30200,10,183,47,47,30
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,101,Government Primary Schools,STATE_EXPENDITURE,Dearness Allowance,2202 01 101 AC 30300,8725346,12419953,11857440,20278863,30
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,101,Government Primary Schools,STATE_EXPENDITURE,Travel Expenses,2202 01 101 AC 30400,151,355,201,370,30
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,101,Government Primary Schools,STATE_EXPENDITURE,Office Expenses,2202 01 101 AC 30500,759,1153,897,990,31
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,101,Government Primary Schools,STATE_EXPENDITURE,Payments for,2202 01 101 AC 33300,21746,0,1,0,31
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,101,Government Primary Schools,STATE_EXPENDITURE,Festival Advances,2202 01 101 AC 34900,-42561,0,0,0,31
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,101,Government Primary Schools,STATE_EXPENDITURE,Compensation Charged,2202 01 101 AC 35100,0,1,1,1,31
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,101,Government Primary Schools,STATE_EXPENDITURE,Voted,2202 01 101 AC 35100,0,1,1,1,31
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,101,Government Primary Schools,STATE_EXPENDITURE,Prizes and Awards,2202 01 101 AC 35900,38,181,111,113,31
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,101,Government Primary Schools,STATE_EXPENDITURE,Salaries,2202 01 101 AD 30100,16555878,16316578,16316508,16305629,31
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,101,Government Primary Schools,STATE_EXPENDITURE,Dearness Allowance,2202 01 101 AD 30300,2635180,3434782,3434778,5874235,31
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,101,Government Primary Schools,STATE_EXPENDITURE,Festival Advances,2202 01 101 AD 34900,-13082,0,0,0,31
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,101,Government Primary Schools,STATE_EXPENDITURE,Computer and,2202 01 101 JF 37600,0,1,1,0,32
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,102,Assistance to Non-Government Primary Schools,STATE_EXPENDITURE,Grants-in-Aid,2202 01 102 AD 30900,96906,100001,100001,100000,32
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,102,Assistance to Non-Government Primary Schools,STATE_EXPENDITURE,Festival Advances,2202 01 102 AD 34900,-25008,0,0,0,32
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,102,Assistance to Non-Government Primary Schools,STATE_EXPENDITURE,Prizes and Awards,2202 01 102 AD 35900,6,60,37,0,32
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,102,Assistance to Non-Government Primary Schools,STATE_EXPENDITURE,Salary Grants,2202 01 102 AD 37900,29976303,31592912,31592912,36520149,32
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,102,Assistance to Non-Government Primary Schools,STATE_EXPENDITURE,Salary Grants,2202 01 102 AE 37900,15981,33426,33426,36407,32
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,102,Assistance to Non-Government Primary Schools,STATE_EXPENDITURE,Salaries,2202 01 102 AF 30100,23961,23322,23322,23237,33
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,102,Assistance to Non-Government Primary Schools,STATE_EXPENDITURE,Dearness Allowance,2202 01 102 AF 30300,3889,4956,4956,8474,33
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,102,Assistance to Non-Government Primary Schools,STATE_EXPENDITURE,Festival Advances,2202 01 102 AF 34900,-34,0,0,0,33
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,102,Assistance to Non-Government Primary Schools,STATE_EXPENDITURE,Salaries,2202 01 102 AG 30100,29579,33091,33091,32913,33
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,102,Assistance to Non-Government Primary Schools,STATE_EXPENDITURE,Dearness Allowance,2202 01 102 AG 30300,4696,6920,6920,11833,33
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,102,Assistance to Non-Government Primary Schools,STATE_EXPENDITURE,Festival Advances,2202 01 102 AG 34900,-46,0,0,0,33
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,103,Assistance to Local Bodies for Primary Education,STATE_EXPENDITURE,Grants-in-Aid,2202 01 103 AB 30900,45434,65373,50000,65374,34
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,104,Inspection,STATE_EXPENDITURE,Salaries,2202 01 104 AA 30100,1716066,1943251,1942589,1942691,34
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,104,Inspection,STATE_EXPENDITURE,Wages,2202 01 104 AA 30200,602,1223,1229,1229,34
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,104,Inspection,STATE_EXPENDITURE,Dearness Allowance,2202 01 104 AA 30300,277095,411766,411766,704210,34
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,104,Inspection,STATE_EXPENDITURE,Travel Expenses,2202 01 104 AA 30400,21316,25910,14306,25584,34
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,104,Inspection,STATE_EXPENDITURE,Office Expenses,2202 01 104 AA 30500,8574,12985,12176,12912,34
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,104,Inspection,STATE_EXPENDITURE,"Rent, Rates and Taxes",2202 01 104 AA 30600,3766,4900,4000,4000,35
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,104,Inspection,STATE_EXPENDITURE,Payments for,2202 01 104 AA 33300,0,0,225,225,35
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,104,Inspection,STATE_EXPENDITURE,Festival Advances,2202 01 104 AA 34900,-31,0,0,0,35
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,104,Inspection,STATE_EXPENDITURE,Compensation Charged,2202 01 104 AA 35100,0,1,1,1,35
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,104,Inspection,STATE_EXPENDITURE,Prizes and Awards,2202 01 104 AA 35900,60,169,103,105,35
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,104,Inspection,STATE_EXPENDITURE,Computer and,2202 01 104 AA 37600,1300,1556,1510,1516,35
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,108,Text Books,STATE_EXPENDITURE,Cost of Books/Note,2202 01 108 JC 36800,802000,440000,1819680,1160000,36
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,789,Special Component Plan for Scheduled Castes,STATE_EXPENDITURE,Computer and,2202 01 789 JE 37600,0,1,1,0,36
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,789,Special Component Plan for Scheduled Castes,STATE_EXPENDITURE,Materials and Supplies,2202 01 789 JF 32400,103584,102541,122173,122173,36
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,789,Special Component Plan for Scheduled Castes,STATE_EXPENDITURE,Cost of Books/Note,2202 01 789 JF 36800,1872,1775,1801,1775,36
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,789,Special Component Plan for Scheduled Castes,STATE_EXPENDITURE,Computer and,2202 01 789 JG 37600,0,1,1,0,36
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,789,Special Component Plan for Scheduled Castes,STATE_EXPENDITURE,Materials and Supplies,2202 01 789 JH 32400,4023,3611,4882,3611,37
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,796,Tribal Area Sub-Plan,STATE_EXPENDITURE,Cost of Books/Note,2202 01 796 JA 36800,10025,5500,22746,14500,37
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,796,Tribal Area Sub-Plan,STATE_EXPENDITURE,"Clothing, Tentage and",2202 01 796 JB 34600,142704,204650,204650,204650,37
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,796,Tribal Area Sub-Plan,STATE_EXPENDITURE,Computer and,2202 01 796 JC 37600,0,1,1,0,37
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,796,Tribal Area Sub-Plan,STATE_EXPENDITURE,Materials and Supplies,2202 01 796 JE 32400,8632,8545,10181,10181,38
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,796,Tribal Area Sub-Plan,STATE_EXPENDITURE,Cost of Books/Note,2202 01 796 JE 36800,99,95,95,95,38
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,796,Tribal Area Sub-Plan,STATE_EXPENDITURE,Computer and,2202 01 796 JF 37600,0,1,1,0,38
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,796,Tribal Area Sub-Plan,STATE_EXPENDITURE,Materials and Supplies,2202 01 796 JG 32400,161,144,195,144,38
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,800,Other Expenditure,STATE_EXPENDITURE,Grants-in-Aid,2202 01 800 AD 30900,0,1,1,0,39
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,800,Other Expenditure,STATE_EXPENDITURE,Prizes and Awards,2202 01 800 AV 35900,709,1976,2180,2212,39
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,800,Other Expenditure,STATE_EXPENDITURE,Office Expenses,2202 01 800 AY 30500,89565,99943,99443,109400,39
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,800,Other Expenditure,STATE_EXPENDITURE,Grants-in-Aid,2202 01 800 BB 30900,30000,30000,30000,30000,39
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,800,Other Expenditure,STATE_EXPENDITURE,Transport Charges,2202 01 800 BC 37300,50000,50000,50000,50000,39
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,800,Other Expenditure,STATE_EXPENDITURE,Advertising and,2202 01 800 JC 30800,2679,3000,2679,3000,40
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,800,Other Expenditure,STATE_EXPENDITURE,Service or Commitment,2202 01 800 JC 34200,0,50000,1,1,40
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,800,Other Expenditure,STATE_EXPENDITURE,"Clothing, Tentage and",2202 01 800 JC 34600,3084719,3028820,3028820,3028820,40
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,800,Other Expenditure,STATE_EXPENDITURE,Materials and Supplies,2202 01 800 JK 32400,359418,366748,798312,366748,40
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,800,Other Expenditure,STATE_EXPENDITURE,Materials and Supplies,2202 01 800 KG 32400,319384,316167,376699,376699,40
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,800,Other Expenditure,STATE_EXPENDITURE,Payments for,2202 01 800 KG 33300,0,1,1,0,40
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,800,Other Expenditure,STATE_EXPENDITURE,Cost of Books/Note,2202 01 800 KG 36800,7881,7609,7583,7609,40
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,800,Other Expenditure,STATE_EXPENDITURE,Payments for,2202 01 800 KH 33300,0,1,0,0,41
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,800,Other Expenditure,STATE_EXPENDITURE,Cost of Books/Note,2202 01 800 KI 36800,317690,268315,420000,420000,41
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,800,Other Expenditure,STATE_EXPENDITURE,Computer and,2202 01 800 KJ 37600,0,1,1,0,41
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,800,Other Expenditure,STATE_EXPENDITURE,Materials and Supplies,2202 01 800 KN 32400,11909,10687,14449,10687,41
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,800,Other Expenditure,STATE_EXPENDITURE,Cost of Books/Note,2202 01 800 KO 36800,0,1,1,1,41
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,800,Other Expenditure,STATE_EXPENDITURE,Transport Charges,2202 01 800 KQ 37300,0,1,1,0,42
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,911,Deduct - Recoveries of Overpayments,STATE_EXPENDITURE,Deduct-Recoveries,2202 01 911 AA 37700,-1538,0,0,0,42
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,911,Deduct - Recoveries of Overpayments,STATE_EXPENDITURE,Deduct-Recoveries,2202 01 911 AC 37700,-213,0,0,0,42
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,01,Elementary Education,911,Deduct - Recoveries of Overpayments,STATE_EXPENDITURE,Deduct-Recoveries,2202 01 911 JF 37700,-109250,0,0,0,43
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,02,Secondary Education,911,Deduct - Recoveries of Overpayments,STATE_EXPENDITURE,Deduct-Recoveries,2202 02 911 JY 37700,-4766,0,0,0,43
+43,02,Directorate of Elementary Education,2202,GENERAL EDUCATION,05,Language Development,102,Promotion of Modern Indian Languages and Literature Central Sector Schemes Education,,Grants-in-Aid,2202 05 102 SA 30900,0,1,1,0,44
+43,02,Directorate of Elementary Education,2225,"WELFARE OF SCHEDULED CASTE, SCHEDULED TRIBES, OTHER BACKWARD CLASSES AND MINORITIES",01,Welfare of Scheduled Castes,789,Special Component Plan for Scheduled Castes,STATE_EXPENDITURE,Cost of Books/Note,2225 01 789 JA 36800,190475,104500,432174,275500,44
+43,02,Directorate of Elementary Education,2225,"WELFARE OF SCHEDULED CASTE, SCHEDULED TRIBES, OTHER BACKWARD CLASSES AND MINORITIES",01,Welfare of Scheduled Castes,789,Special Component Plan for Scheduled Castes,STATE_EXPENDITURE,"Clothing, Tentage and",2225 01 789 JB 34600,856965,859530,859530,859530,44
+43,02,Directorate of Elementary Education,2225,"WELFARE OF SCHEDULED CASTE, SCHEDULED TRIBES, OTHER BACKWARD CLASSES AND MINORITIES",01,Welfare of Scheduled Castes,789,Special Component Plan for Scheduled Castes,STATE_EXPENDITURE,Materials and Supplies,2225 01 789 JE 32400,116568,118945,258912,118945,45
+43,02,Directorate of Elementary Education,2225,"WELFARE OF SCHEDULED CASTE, SCHEDULED TRIBES, OTHER BACKWARD CLASSES AND MINORITIES",01,Welfare of Scheduled Castes,789,Special Component Plan for Scheduled Castes,STATE_EXPENDITURE,Cost of Books/Note,2225 01 789 JG 36800,131614,111159,174000,174000,45
+43,02,Directorate of Elementary Education,2225,"WELFARE OF SCHEDULED CASTE, SCHEDULED TRIBES, OTHER BACKWARD CLASSES AND MINORITIES",02,Welfare of Scheduled Tribes,796,Tribal Area Sub-Plan,STATE_EXPENDITURE,Cost of Books/Note,2225 02 796 JF 36800,4538,3833,6000,6000,45
+43,02,Directorate of Elementary Education,2225,"WELFARE OF SCHEDULED CASTE, SCHEDULED TRIBES, OTHER BACKWARD CLASSES AND MINORITIES",02,Welfare of Scheduled Tribes,796,Tribal Area Sub-Plan,STATE_EXPENDITURE,Materials and Supplies,2225 02 796 JX 32400,9664,9912,21576,9912,45
+43,02,Directorate of Elementary Education,2225,"WELFARE OF SCHEDULED CASTE, SCHEDULED TRIBES, OTHER BACKWARD CLASSES AND MINORITIES",03,Welfare of Backward Classes,277,Education,STATE_EXPENDITURE,Salaries,2225 03 277 BK 30100,4787,5527,5531,5431,46
+43,02,Directorate of Elementary Education,2225,"WELFARE OF SCHEDULED CASTE, SCHEDULED TRIBES, OTHER BACKWARD CLASSES AND MINORITIES",03,Welfare of Backward Classes,277,Education,STATE_EXPENDITURE,Dearness Allowance,2225 03 277 BK 30300,723,1084,1084,1853,46
+43,02,Directorate of Elementary Education,2225,"WELFARE OF SCHEDULED CASTE, SCHEDULED TRIBES, OTHER BACKWARD CLASSES AND MINORITIES",03,Welfare of Backward Classes,277,Education,STATE_EXPENDITURE,Office Expenses,2225 03 277 BK 30500,2,7,7,7,46
+43,02,Directorate of Elementary Education,2225,"WELFARE OF SCHEDULED CASTE, SCHEDULED TRIBES, OTHER BACKWARD CLASSES AND MINORITIES",03,Welfare of Backward Classes,277,Education,STATE_EXPENDITURE,Festival Advances,2225 03 277 BK 34900,8,0,0,0,46
+43,02,Directorate of Elementary Education,2225,"WELFARE OF SCHEDULED CASTE, SCHEDULED TRIBES, OTHER BACKWARD CLASSES AND MINORITIES",03,Welfare of Backward Classes,277,Education,STATE_EXPENDITURE,Feeding/Dietary Charges,2225 03 277 BK 36700,0,180,180,180,46
+43,02,Directorate of Elementary Education,2235,SOCIAL SECURITY AND WELFARE,60,Other Social Security and Welfare Programmes,200,Other Programmes,STATE_EXPENDITURE,Contributions,2235 60 200 CF 31000,6296,8000,8000,8000,47
+43,02,Directorate of Elementary Education,2235,SOCIAL SECURITY AND WELFARE,60,Other Social Security and Welfare Programmes,200,Other Programmes,STATE_EXPENDITURE,Contributions,2235 60 200 DG 31000,400,1000,1000,1000,47
+43,02,Directorate of Elementary Education,4202,"CAPITAL OUTLAY ON EDUCATION, SPORTS, ART AND CULTURE",01,General Education,201,Elementary Education,STATE_EXPENDITURE,Major Works,4202 01 201 JG 41600,0,1,0,0,47
+43,02,Directorate of Elementary Education,4202,"CAPITAL OUTLAY ON EDUCATION, SPORTS, ART AND CULTURE",01,General Education,902,Deduct - Amount met from State Innovation Fund,STATE_EXPENDITURE,Inter-Account Transfers,4202 01 902 JA 43000,0,-1,0,0,48
+43,03,Directorate of School Education,2059,PUBLIC WORKS,01,Office Buildings,053,Maintenance and Repairs,STATE_EXPENDITURE,Maintenance,2059 01 053 AR 31800,982697,1000000,1000000,1500000,56
+43,03,Directorate of School Education,2059,PUBLIC WORKS,01,Office Buildings,053,Maintenance and Repairs,STATE_EXPENDITURE,Maintenance,2059 01 053 BS 31800,4177,4410,10000,10000,56
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,001,Direction and Administration,STATE_EXPENDITURE,Salaries,2202 02 001 AA 30100,135983,149273,151484,157334,56
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,001,Direction and Administration,STATE_EXPENDITURE,Wages,2202 02 001 AA 30200,54,91,155,143,57
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,001,Direction and Administration,STATE_EXPENDITURE,Dearness Allowance,2202 02 001 AA 30300,21097,29085,29584,50596,57
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,001,Direction and Administration,STATE_EXPENDITURE,Travel Expenses,2202 02 001 AA 30400,293,1240,1092,1240,57
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,001,Direction and Administration,STATE_EXPENDITURE,Office Expenses,2202 02 001 AA 30500,6070,8240,8290,9640,57
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,001,Direction and Administration,STATE_EXPENDITURE,"Rent, Rates and Taxes",2202 02 001 AA 30600,255,270,270,280,57
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,001,Direction and Administration,STATE_EXPENDITURE,Advertising and,2202 02 001 AA 30800,1258,480,480,480,57
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,001,Direction and Administration,STATE_EXPENDITURE,Machinery and,2202 02 001 AA 31900,67,201,201,201,57
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,001,Direction and Administration,STATE_EXPENDITURE,Motor Vehicles,2202 02 001 AA 32100,0,22,15,19,57
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,001,Direction and Administration,STATE_EXPENDITURE,Interest,2202 02 001 AA 32500,0,1,1,1,57
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,001,Direction and Administration,STATE_EXPENDITURE,Payments for,2202 02 001 AA 33300,3791,4046,4501,4105,58
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,001,Direction and Administration,STATE_EXPENDITURE,"Petroleum, Oil and",2202 02 001 AA 34500,798,991,991,1154,58
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,001,Direction and Administration,STATE_EXPENDITURE,"Clothing, Tentage and",2202 02 001 AA 34600,0,1,1,1,58
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,001,Direction and Administration,STATE_EXPENDITURE,Festival Advances,2202 02 001 AA 34900,64,0,0,0,58
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,001,Direction and Administration,STATE_EXPENDITURE,Compensation Charged,2202 02 001 AA 35100,0,1,1,1,58
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,001,Direction and Administration,STATE_EXPENDITURE,Prizes and Awards,2202 02 001 AA 35900,6,10,22,10,58
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,001,Direction and Administration,STATE_EXPENDITURE,Lands Charged,2202 02 001 AA 36400,53,2,2,2,58
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,001,Direction and Administration,STATE_EXPENDITURE,Cost of Books/Note,2202 02 001 AA 36800,0,1,50,75,58
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,001,Direction and Administration,STATE_EXPENDITURE,Training,2202 02 001 AA 37200,16,16,16,16,59
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,001,Direction and Administration,STATE_EXPENDITURE,Computer and,2202 02 001 AA 37600,5113,6101,6150,6150,59
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,001,Direction and Administration,STATE_EXPENDITURE,Travel Expenses,2202 02 001 AD 30400,0,13300,1,13300,59
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,001,Direction and Administration,STATE_EXPENDITURE,Office Expenses,2202 02 001 AD 30500,0,16700,1,16700,59
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,001,Direction and Administration,STATE_EXPENDITURE,Office Expenses,2202 02 001 AE 30500,0,1544,1544,1544,59
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,001,Direction and Administration,STATE_EXPENDITURE,Salaries,2202 02 001 AF 30100,0,1656,5,5,59
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,001,Direction and Administration,STATE_EXPENDITURE,Dearness Allowance,2202 02 001 AF 30300,0,270,1,1,59
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,001,Direction and Administration,STATE_EXPENDITURE,Travel Expenses,2202 02 001 AF 30400,0,500,1,500,59
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,001,Direction and Administration,STATE_EXPENDITURE,Office Expenses,2202 02 001 AF 30500,0,100,1,1,59
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,001,Direction and Administration,STATE_EXPENDITURE,Minor Works,2202 02 001 AF 31700,0,1,1,1,60
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,001,Direction and Administration,STATE_EXPENDITURE,Payments for,2202 02 001 AF 33300,0,1,1,1,60
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,001,Direction and Administration,STATE_EXPENDITURE,"Petroleum, Oil and",2202 02 001 AF 34500,0,216,1,1,60
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,001,Direction and Administration,STATE_EXPENDITURE,Computer and,2202 02 001 AF 37600,0,52,3,3,60
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,004,Research and Training,STATE_EXPENDITURE,Training,2202 02 004 JI 37200,0,1,1,1,60
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,004,Research and Training,STATE_CENTRE,Other Charges,2202 02 004 UB 33400,0,1,1,1,61
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,053,Maintenance of Buildings,STATE_EXPENDITURE,Grants-in-Aid,2202 02 053 AA 30900,0,0,0,312500,61
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,101,Inspection,STATE_EXPENDITURE,Salaries,2202 02 101 AA 30100,1516178,1663588,1697614,1763996,61
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,101,Inspection,STATE_EXPENDITURE,Wages,2202 02 101 AA 30200,179,125,160,160,61
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,101,Inspection,STATE_EXPENDITURE,Dearness Allowance,2202 02 101 AA 30300,243766,345149,351078,600421,61
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,101,Inspection,STATE_EXPENDITURE,Travel Expenses,2202 02 101 AA 30400,14822,23630,20480,23500,61
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,101,Inspection,STATE_EXPENDITURE,Office Expenses,2202 02 101 AA 30500,14973,19647,20978,20778,62
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,101,Inspection,STATE_EXPENDITURE,"Rent, Rates and Taxes",2202 02 101 AA 30600,1832,3669,3669,3669,62
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,101,Inspection,STATE_EXPENDITURE,Machinery and,2202 02 101 AA 31900,0,0,105,0,62
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,101,Inspection,STATE_EXPENDITURE,Motor Vehicles,2202 02 101 AA 32100,178,274,188,234,62
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,101,Inspection,STATE_EXPENDITURE,Payments for,2202 02 101 AA 33300,720,909,951,1000,62
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,101,Inspection,STATE_EXPENDITURE,"Petroleum, Oil and",2202 02 101 AA 34500,9631,14908,12063,12900,62
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,101,Inspection,STATE_EXPENDITURE,Festival Advances,2202 02 101 AA 34900,215,0,0,0,62
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,101,Inspection,STATE_EXPENDITURE,Prizes and Awards,2202 02 101 AA 35900,68,80,80,80,62
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,101,Inspection,STATE_EXPENDITURE,Training,2202 02 101 AA 37200,0,1,1,1,62
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,101,Inspection,STATE_EXPENDITURE,Computer and,2202 02 101 AA 37600,125,125,430,140,62
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,101,Inspection,STATE_EXPENDITURE,Materials and Supplies,2202 02 101 AD 32400,0,1,1,1,63
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,101,Inspection,STATE_EXPENDITURE,Computer and,2202 02 101 AD 37600,0,1,1,1,63
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,106,Text-Books,STATE_EXPENDITURE,Cost of Books/Note,2202 02 106 JC 36800,665000,315000,1409246,972000,63
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,107,Scholarships,STATE_EXPENDITURE,Scholarships and,2202 02 107 AA 31200,11349,11290,11290,11290,63
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,107,Scholarships,STATE_EXPENDITURE,Scholarships and,2202 02 107 AB 31200,272,1,1,1,64
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,107,Scholarships,STATE_EXPENDITURE,Scholarships and,2202 02 107 AC 31200,0,14530,14530,14530,64
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,107,Scholarships,STATE_CENTRE,Scholarships and,2202 02 107 UA 31200,0,1,1,1,64
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,107,Scholarships,STATE_CENTRE,Scholarships and,2202 02 107 UB 31200,0,1,1,1,64
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,109,Government Secondary Schools,STATE_EXPENDITURE,Salaries,2202 02 109 AA 30100,61671300,62391800,63399057,65876414,65
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,109,Government Secondary Schools,STATE_EXPENDITURE,Wages,2202 02 109 AA 30200,1424,1454,1454,1454,65
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,109,Government Secondary Schools,STATE_EXPENDITURE,Dearness Allowance,2202 02 109 AA 30300,9868703,13270652,13384219,22889989,65
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,109,Government Secondary Schools,STATE_EXPENDITURE,Travel Expenses,2202 02 109 AA 30400,13723,20844,17826,20418,65
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,109,Government Secondary Schools,STATE_EXPENDITURE,Office Expenses,2202 02 109 AA 30500,98942,101253,102932,127866,65
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,109,Government Secondary Schools,STATE_EXPENDITURE,"Rent, Rates and Taxes",2202 02 109 AA 30600,0,271,271,271,65
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,109,Government Secondary Schools,STATE_EXPENDITURE,Payments for,2202 02 109 AA 33300,1994,380,139111,441,65
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,109,Government Secondary Schools,STATE_EXPENDITURE,Service or Commitment,2202 02 109 AA 34200,0,1,1,1,65
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,109,Government Secondary Schools,STATE_EXPENDITURE,Festival Advances,2202 02 109 AA 34900,-14460,0,0,0,66
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,109,Government Secondary Schools,STATE_EXPENDITURE,Compensation Charged,2202 02 109 AA 35100,1035,1,1,1,66
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,109,Government Secondary Schools,STATE_EXPENDITURE,Prizes and Awards,2202 02 109 AA 35900,314,1165,1160,1165,66
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,109,Government Secondary Schools,STATE_EXPENDITURE,Salaries,2202 02 109 AB 30100,4704199,4346663,4414139,4585616,66
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,109,Government Secondary Schools,STATE_EXPENDITURE,Wages,2202 02 109 AB 30200,0,500,200,200,66
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,109,Government Secondary Schools,STATE_EXPENDITURE,Dearness Allowance,2202 02 109 AB 30300,716016,885776,900993,1540899,66
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,109,Government Secondary Schools,STATE_EXPENDITURE,Travel Expenses,2202 02 109 AB 30400,123,460,403,460,66
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,109,Government Secondary Schools,STATE_EXPENDITURE,Office Expenses,2202 02 109 AB 30500,1321,1298,1298,1493,66
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,109,Government Secondary Schools,STATE_EXPENDITURE,Payments for,2202 02 109 AB 33300,0,1,1,1,67
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,109,Government Secondary Schools,STATE_EXPENDITURE,Festival Advances,2202 02 109 AB 34900,-888,0,0,0,67
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,109,Government Secondary Schools,STATE_EXPENDITURE,Prizes and Awards,2202 02 109 AB 35900,6,30,30,30,67
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,109,Government Secondary Schools,STATE_EXPENDITURE,Salaries,2202 02 109 AZ 30100,5966423,6245472,6346332,6595070,67
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,109,Government Secondary Schools,STATE_EXPENDITURE,Dearness Allowance,2202 02 109 AZ 30300,953152,1321397,1344100,2298709,67
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,109,Government Secondary Schools,STATE_EXPENDITURE,Festival Advances,2202 02 109 AZ 34900,-2347,0,0,0,67
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,109,Government Secondary Schools,STATE_EXPENDITURE,Compensation,2202 02 109 BA 35100,161968,177784,177784,177784,68
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,109,Government Secondary Schools,STATE_EXPENDITURE,Compensation,2202 02 109 BB 35100,0,1,1,1,68
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,109,Government Secondary Schools,STATE_EXPENDITURE,Salaries,2202 02 109 BC 30100,5339392,6020960,6113792,6351391,68
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,109,Government Secondary Schools,STATE_EXPENDITURE,Dearness Allowance,2202 02 109 BC 30300,849619,1370092,1279197,2187713,68
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,109,Government Secondary Schools,STATE_EXPENDITURE,Travel Expenses,2202 02 109 BC 30400,80,220,176,210,68
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,109,Government Secondary Schools,STATE_EXPENDITURE,Payments for,2202 02 109 BC 33300,1837,2684,2684,2684,68
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,109,Government Secondary Schools,STATE_EXPENDITURE,Festival Advances,2202 02 109 BC 34900,1894,0,0,0,68
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,109,Government Secondary Schools,STATE_EXPENDITURE,Salaries,2202 02 109 BE 30100,0,1,1,1,69
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,109,Government Secondary Schools,STATE_EXPENDITURE,Training,2202 02 109 BF 37200,0,1,1,1,69
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,109,Government Secondary Schools,STATE_EXPENDITURE,Cost of Books/Note,2202 02 109 BG 36800,0,1,1,1,69
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,109,Government Secondary Schools,STATE_EXPENDITURE,Machinery and,2202 02 109 KD 31900,0,0,0,78851,69
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,109,Government Secondary Schools,STATE_EXPENDITURE,Materials and Supplies,2202 02 109 KD 32400,0,1,1,108617,69
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,109,Government Secondary Schools,STATE_EXPENDITURE,Materials and Supplies,2202 02 109 KF 32400,0,1,1,1,70
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,109,Government Secondary Schools,STATE_EXPENDITURE,Training,2202 02 109 KG 37200,0,1,1,1,70
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,109,Government Secondary Schools,STATE_EXPENDITURE,Salaries,2202 02 109 KH 30100,4682162,5143105,5225155,5429046,70
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,109,Government Secondary Schools,STATE_EXPENDITURE,Dearness Allowance,2202 02 109 KH 30300,746719,1084146,1102772,1885985,70
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,109,Government Secondary Schools,STATE_EXPENDITURE,Travel Expenses,2202 02 109 KH 30400,70,530,446,520,70
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,109,Government Secondary Schools,STATE_EXPENDITURE,Festival Advances,2202 02 109 KH 34900,-673,0,0,0,70
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,109,Government Secondary Schools,STATE_EXPENDITURE,Salaries,2202 02 109 KI 30100,463164,488740,497486,517393,70
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,109,Government Secondary Schools,STATE_EXPENDITURE,Dearness Allowance,2202 02 109 KI 30300,71774,102851,104617,178919,71
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,109,Government Secondary Schools,STATE_EXPENDITURE,Travel Expenses,2202 02 109 KI 30400,30,470,394,460,71
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,109,Government Secondary Schools,STATE_EXPENDITURE,Payments for,2202 02 109 KI 33300,7488,19150,18980,18980,71
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,109,Government Secondary Schools,STATE_EXPENDITURE,Festival Advances,2202 02 109 KI 34900,-486,0,0,0,71
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,109,Government Secondary Schools,STATE_EXPENDITURE,Grants-in-Aid,2202 02 109 KJ 30900,1782705,2132395,2132395,2132395,71
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,109,Government Secondary Schools,STATE_EXPENDITURE,Computer and,2202 02 109 KS 37600,0,1,1,1,71
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,109,Government Secondary Schools,STATE_EXPENDITURE,Office Expenses,2202 02 109 KT 30500,0,0,3353,0,71
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,109,Government Secondary Schools,STATE_EXPENDITURE,"Rent, Rates and Taxes",2202 02 109 KT 30600,0,0,1050,0,72
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,109,Government Secondary Schools,STATE_EXPENDITURE,Grants-in-Aid,2202 02 109 KT 30900,0,0,0,1250000,72
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,109,Government Secondary Schools,STATE_EXPENDITURE,Minor Works,2202 02 109 KT 31700,176000,1,63,0,72
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,109,Government Secondary Schools,STATE_EXPENDITURE,Maintenance,2202 02 109 KT 31800,0,0,1263,0,72
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,109,Government Secondary Schools,STATE_EXPENDITURE,Tools and Plant,2202 02 109 KT 32000,0,0,788,0,72
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,109,Government Secondary Schools,STATE_EXPENDITURE,Materials and Supplies,2202 02 109 KT 32400,0,0,2463,0,72
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,109,Government Secondary Schools,STATE_EXPENDITURE,Payments for,2202 02 109 KT 33300,0,0,10630,0,72
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,109,Government Secondary Schools,STATE_EXPENDITURE,"Clothing, Tentage and",2202 02 109 KT 34600,0,0,1050,0,72
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,109,Government Secondary Schools,STATE_EXPENDITURE,Feeding/Dietary Charges,2202 02 109 KT 36700,0,0,22050,0,72
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,109,Government Secondary Schools,STATE_EXPENDITURE,Cost of Books/Note,2202 02 109 KT 36800,0,0,1950,0,72
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,109,Government Secondary Schools,STATE_EXPENDITURE,Training,2202 02 109 KT 37200,0,0,2983,0,72
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,109,Government Secondary Schools,STATE_EXPENDITURE,Transport Charges,2202 02 109 KT 37300,0,0,875,0,73
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,109,Government Secondary Schools,STATE_EXPENDITURE,Computer and,2202 02 109 KT 37600,0,0,7295,0,73
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,109,Government Secondary Schools,STATE_EXPENDITURE,Miscellaneous,2202 02 109 KT 39900,0,0,2500,0,73
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,109,Government Secondary Schools,STATE_CENTRE,Computer and,2202 02 109 UA 37600,0,1,1,1,73
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,109,Government Secondary Schools,STATE_CENTRE,Payments for,2202 02 109 UB 33300,0,1,1,1,73
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,109,Government Secondary Schools,STATE_CENTRE,Computer and,2202 02 109 UB 37600,0,1,1,1,73
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,109,Government Secondary Schools,STATE_CENTRE,Payments for,2202 02 109 UC 33300,0,1,1,1,73
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,109,Government Secondary Schools,STATE_CENTRE,Salaries,2202 02 109 UE 30100,3046,1768,1968,2124,74
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,109,Government Secondary Schools,STATE_CENTRE,Dearness Allowance,2202 02 109 UE 30300,472,356,356,608,74
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,109,Government Secondary Schools,STATE_CENTRE,Travel Expenses,2202 02 109 UE 30400,0,134,75,101,74
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,109,Government Secondary Schools,STATE_CENTRE,Office Expenses,2202 02 109 UE 30500,3,18,11,18,74
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,109,Government Secondary Schools,STATE_CENTRE,Motor Vehicles,2202 02 109 UE 32100,0,1,1,1,74
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,109,Government Secondary Schools,STATE_CENTRE,"Petroleum, Oil and",2202 02 109 UE 34500,69,73,75,78,74
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,109,Government Secondary Schools,STATE_CENTRE,Festival Advances,2202 02 109 UE 34900,-6,0,0,0,74
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,109,Government Secondary Schools,STATE_CENTRE,Other Charges,2202 02 109 UF 33400,0,1,1,1,74
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,109,Government Secondary Schools,STATE_CENTRE,Computer and,2202 02 109 UI 37600,0,1,1,1,75
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,109,Government Secondary Schools,STATE_CENTRE,Payments for,2202 02 109 UJ 33300,0,1,1,1,75
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,109,Government Secondary Schools,STATE_CENTRE,Computer and,2202 02 109 UJ 37600,0,1,1,1,75
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,109,Government Secondary Schools,STATE_CENTRE,Payments for,2202 02 109 UK 33300,0,1,1,1,75
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,109,Government Secondary Schools,STATE_CENTRE,Salaries,2202 02 109 UL 30100,0,1178,1302,1407,75
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,109,Government Secondary Schools,STATE_CENTRE,Dearness Allowance,2202 02 109 UL 30300,0,238,238,406,75
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,109,Government Secondary Schools,STATE_CENTRE,Travel Expenses,2202 02 109 UL 30400,0,90,51,68,76
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,109,Government Secondary Schools,STATE_CENTRE,Office Expenses,2202 02 109 UL 30500,0,13,7,13,76
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,109,Government Secondary Schools,STATE_CENTRE,Motor Vehicles,2202 02 109 UL 32100,0,1,1,1,76
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,109,Government Secondary Schools,STATE_CENTRE,"Petroleum, Oil and",2202 02 109 UL 34500,0,48,50,50,76
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,109,Government Secondary Schools,STATE_CENTRE,Other Charges,2202 02 109 UM 33400,0,1,1,1,76
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,109,Government Secondary Schools,STATE_CENTRE,Grants-in-Aid,2202 02 109 UO 30900,0,1,1,1,76
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,110,Assistance to Non-Government Secondary Schools,STATE_EXPENDITURE,Wages,2202 02 110 AA 30200,4592,4786,4958,4958,77
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,110,Assistance to Non-Government Secondary Schools,STATE_EXPENDITURE,Payments for,2202 02 110 AA 33300,0,2,2,2,77
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,110,Assistance to Non-Government Secondary Schools,STATE_EXPENDITURE,Service or Commitment,2202 02 110 AA 34200,0,1,1,1,77
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,110,Assistance to Non-Government Secondary Schools,STATE_EXPENDITURE,Festival Advances,2202 02 110 AA 34900,-13548,0,0,0,77
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,110,Assistance to Non-Government Secondary Schools,STATE_EXPENDITURE,Prizes and Awards,2202 02 110 AA 35900,8,300,300,300,77
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,110,Assistance to Non-Government Secondary Schools,STATE_EXPENDITURE,Salary Grants,2202 02 110 AA 37900,32879765,35745654,35638839,31687568,77
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,110,Assistance to Non-Government Secondary Schools,STATE_EXPENDITURE,Grants-in-Aid,2202 02 110 AB 30900,131892,139869,139869,238334,77
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,110,Assistance to Non-Government Secondary Schools,STATE_EXPENDITURE,Grants-in-Aid,2202 02 110 JD 30900,7500,0,0,0,78
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,110,Assistance to Non-Government Secondary Schools,STATE_CENTRE,Grants-in-Aid,2202 02 110 UA 30900,0,1,1,1,78
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,110,Assistance to Non-Government Secondary Schools,STATE_CENTRE,Grants-in-Aid,2202 02 110 UB 30900,0,1,1,1,78
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,789,Special Component Plan for Scheduled Castes,STATE_EXPENDITURE,Grants-in-Aid,2202 02 789 JH 30900,655406,783969,783969,783969,78
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,789,Special Component Plan for Scheduled Castes,STATE_EXPENDITURE,Materials and Supplies,2202 02 789 JI 32400,112614,112614,309387,146299,79
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,789,Special Component Plan for Scheduled Castes,STATE_EXPENDITURE,Cost of Books/Note,2202 02 789 JI 36800,3746,3746,4039,3746,79
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,789,Special Component Plan for Scheduled Castes,STATE_EXPENDITURE,Cost of Books/Note,2202 02 789 JK 36800,178775,179265,202466,179265,79
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,789,Special Component Plan for Scheduled Castes,STATE_EXPENDITURE,Materials and Supplies,2202 02 789 JL 32400,2500,2500,3884,2500,79
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,789,Special Component Plan for Scheduled Castes,STATE_EXPENDITURE,Materials and Supplies,2202 02 789 JM 32400,0,1,1,1,79
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,793,Special Central Assistance for Scheduled Caste Component Plan Schemes Shared between,STATE_CENTRE,Payments for,2202 02 793 UA 33300,0,1,1,1,80
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,793,Special Central Assistance for Scheduled Caste Component Plan Schemes Shared between,STATE_CENTRE,Computer and,2202 02 793 UA 37600,0,1,1,1,80
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,793,Special Central Assistance for Scheduled Caste Component Plan Schemes Shared between,STATE_CENTRE,Payments for,2202 02 793 UB 33300,0,1,1,1,80
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,793,Special Central Assistance for Scheduled Caste Component Plan Schemes Shared between,STATE_CENTRE,Payments for,2202 02 793 UF 33300,0,1,1,1,80
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,793,Special Central Assistance for Scheduled Caste Component Plan Schemes Shared between,STATE_CENTRE,Computer and,2202 02 793 UF 37600,0,1,1,1,80
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,793,Special Central Assistance for Scheduled Caste Component Plan Schemes Shared between,STATE_CENTRE,Payments for,2202 02 793 UG 33300,0,1,1,1,81
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,794,Special Central Assistance for Tribal Sub-Plan Schemes Shared between,STATE_CENTRE,Payments for,2202 02 794 UA 33300,0,1,1,1,81
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,794,Special Central Assistance for Tribal Sub-Plan Schemes Shared between,STATE_CENTRE,Computer and,2202 02 794 UA 37600,0,1,1,1,81
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,794,Special Central Assistance for Tribal Sub-Plan Schemes Shared between,STATE_CENTRE,Payments for,2202 02 794 UB 33300,0,1,1,1,81
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,794,Special Central Assistance for Tribal Sub-Plan Schemes Shared between,STATE_CENTRE,Payments for,2202 02 794 UF 33300,0,1,1,1,81
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,794,Special Central Assistance for Tribal Sub-Plan Schemes Shared between,STATE_CENTRE,Computer and,2202 02 794 UF 37600,0,1,1,1,81
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,794,Special Central Assistance for Tribal Sub-Plan Schemes Shared between,STATE_CENTRE,Payments for,2202 02 794 UG 33300,0,1,1,1,82
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,796,Tribal Area Sub-Plan,STATE_EXPENDITURE,Grants-in-Aid,2202 02 796 JB 30900,183513,219511,219511,219511,82
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,796,Tribal Area Sub-Plan,STATE_EXPENDITURE,Materials and Supplies,2202 02 796 JC 32400,4160,4160,8149,5865,82
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,796,Tribal Area Sub-Plan,STATE_EXPENDITURE,Materials and Supplies,2202 02 796 JD 32400,9792,9792,13027,9792,82
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,796,Tribal Area Sub-Plan,STATE_EXPENDITURE,Cost of Books/Note,2202 02 796 JD 36800,197,197,213,197,82
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,796,Tribal Area Sub-Plan,STATE_EXPENDITURE,Cost of Books/Note,2202 02 796 JF 36800,6165,6182,6981,6182,83
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,796,Tribal Area Sub-Plan,STATE_EXPENDITURE,Materials and Supplies,2202 02 796 JG 32400,0,1,1,1,83
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,796,Tribal Area Sub-Plan,STATE_EXPENDITURE,Materials and Supplies,2202 02 796 JH 32400,100,100,162,100,83
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,800,Other Expenditure,STATE_EXPENDITURE,Grants-in-Aid,2202 02 800 AA 30900,13000,13800,60800,50800,83
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,800,Other Expenditure,STATE_EXPENDITURE,Contributions,2202 02 800 AB 31000,100,100,100,100,83
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,800,Other Expenditure,STATE_EXPENDITURE,Travel Expenses,2202 02 800 AC 30400,0,315,0,315,84
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,800,Other Expenditure,STATE_EXPENDITURE,Office Expenses,2202 02 800 AC 30500,50,50,50,50,84
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,800,Other Expenditure,STATE_EXPENDITURE,Prizes and Awards,2202 02 800 AC 35900,1278,1292,1292,1292,84
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,800,Other Expenditure,STATE_EXPENDITURE,Salaries,2202 02 800 AD 30100,660,885,900,935,84
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,800,Other Expenditure,STATE_EXPENDITURE,Dearness Allowance,2202 02 800 AD 30300,97,173,176,300,84
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,800,Other Expenditure,STATE_EXPENDITURE,Festival Advances,2202 02 800 AD 34900,-6,0,0,0,84
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,800,Other Expenditure,STATE_EXPENDITURE,Grants-in-Aid,2202 02 800 AE 30900,0,1,1,1,84
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,800,Other Expenditure,STATE_EXPENDITURE,Office Expenses,2202 02 800 AM 30500,0,500,500,500,84
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,800,Other Expenditure,STATE_EXPENDITURE,Payments for,2202 02 800 AM 33300,6,7650,7650,7650,85
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,800,Other Expenditure,STATE_EXPENDITURE,Office Expenses,2202 02 800 AQ 30500,0,1,1,1,85
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,800,Other Expenditure,STATE_EXPENDITURE,Prizes and Awards,2202 02 800 AS 35900,0,6475,4608,6475,85
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,800,Other Expenditure,STATE_EXPENDITURE,Prizes and Awards,2202 02 800 AT 35900,500,500,500,500,85
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,800,Other Expenditure,STATE_EXPENDITURE,Grants-in-Aid,2202 02 800 AU 30900,3700,1,850,1,85
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,800,Other Expenditure,STATE_EXPENDITURE,Transport Charges,2202 02 800 AV 37300,50000,50000,115905,50000,86
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,800,Other Expenditure,STATE_EXPENDITURE,Grants-in-Aid,2202 02 800 JP 30900,27000,27000,106825,27000,86
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,800,Other Expenditure,STATE_EXPENDITURE,Grants-in-Aid,2202 02 800 JQ 30900,52124,52153,59400,37000,86
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,800,Other Expenditure,STATE_EXPENDITURE,Materials and Supplies,2202 02 800 JS 32400,307840,307840,602991,433997,87
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,800,Other Expenditure,STATE_EXPENDITURE,Materials and Supplies,2202 02 800 JT 32400,367220,367220,980313,464123,87
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,800,Other Expenditure,STATE_EXPENDITURE,Cost of Books/Note,2202 02 800 JT 36800,15772,15772,17009,15772,87
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,800,Other Expenditure,STATE_EXPENDITURE,Materials and Supplies,2202 02 800 JU 32400,0,1,1,1,87
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,800,Other Expenditure,STATE_EXPENDITURE,Payments for,2202 02 800 JU 33300,0,1,1,1,87
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,800,Other Expenditure,STATE_EXPENDITURE,Cost of Books/Note,2202 02 800 JV 36800,431526,432708,488710,432708,87
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,800,Other Expenditure,STATE_EXPENDITURE,Cost of Books/Note,2202 02 800 JW 36800,0,1,1,1,88
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,800,Other Expenditure,STATE_EXPENDITURE,Grants-in-Aid,2202 02 800 JX 30900,1429,600,600,600,88
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,800,Other Expenditure,STATE_EXPENDITURE,Grants-in-Aid,2202 02 800 JY 30900,0,100000,1,110000,88
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,800,Other Expenditure,STATE_EXPENDITURE,Grants-in-Aid,2202 02 800 JZ 30900,0,2200,1,2200,88
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,800,Other Expenditure,STATE_EXPENDITURE,Materials and Supplies,2202 02 800 KA 32400,0,1,1,1,88
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,800,Other Expenditure,STATE_EXPENDITURE,Materials and Supplies,2202 02 800 KB 32400,7400,7400,12137,7400,89
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,800,Other Expenditure,STATE_CENTRE,Salaries,2202 02 800 UB 30100,28598,0,0,0,89
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,800,Other Expenditure,STATE_CENTRE,Dearness Allowance,2202 02 800 UB 30300,4491,0,0,0,89
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,800,Other Expenditure,STATE_CENTRE,Festival Advances,2202 02 800 UB 34900,14,0,0,0,89
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,800,Other Expenditure,STATE_CENTRE,Salaries,2202 02 800 UH 30100,0,31211,30257,31104,89
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,800,Other Expenditure,STATE_CENTRE,Dearness Allowance,2202 02 800 UH 30300,0,6355,6355,10868,89
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,911,Deduct - Recoveries of Overpayments,STATE_EXPENDITURE,Deduct-Recoveries,2202 02 911 AA 37700,-203444,0,0,0,90
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,911,Deduct - Recoveries of Overpayments,STATE_EXPENDITURE,Deduct-Recoveries,2202 02 911 AB 37700,-219,0,0,0,90
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,911,Deduct - Recoveries of Overpayments,STATE_EXPENDITURE,Deduct-Recoveries,2202 02 911 AC 37700,-7238,0,0,0,90
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,911,Deduct - Recoveries of Overpayments,STATE_EXPENDITURE,Deduct-Recoveries,2202 02 911 AE 37700,-20,0,0,0,91
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,911,Deduct - Recoveries of Overpayments,STATE_EXPENDITURE,Deduct-Recoveries,2202 02 911 AF 37700,-1,0,0,0,91
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,911,Deduct - Recoveries of Overpayments,STATE_EXPENDITURE,Deduct-Recoveries,2202 02 911 JF 37700,-107065,0,0,0,91
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,911,Deduct - Recoveries of Overpayments,STATE_EXPENDITURE,Deduct-Recoveries,2202 02 911 KJ 37700,-2092747,0,0,0,91
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,02,Secondary Education,911,Deduct - Recoveries of Overpayments,STATE_CENTRE,Deduct-Recoveries,2202 02 911 UA 37700,-3325,0,0,0,92
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,05,Language Development,103,Sanskrit Education,STATE_EXPENDITURE,Wages,2202 05 103 AA 30200,57,75,100,100,92
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,05,Language Development,103,Sanskrit Education,STATE_EXPENDITURE,Festival Advances,2202 05 103 AA 34900,-169,0,0,0,92
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,05,Language Development,103,Sanskrit Education,STATE_EXPENDITURE,Prizes and Awards,2202 05 103 AA 35900,0,2,2,2,92
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,05,Language Development,103,Sanskrit Education,STATE_EXPENDITURE,Salary Grants,2202 05 103 AA 37900,72942,94562,79341,70294,92
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,05,Language Development,103,Sanskrit Education,STATE_CENTRE,Scholarships and,2202 05 103 UA 31200,248,0,0,0,93
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,05,Language Development,103,Sanskrit Education,STATE_CENTRE,Grants-in-Aid,2202 05 103 UC 30900,0,2,0,0,93
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,05,Language Development,103,Sanskrit Education,STATE_CENTRE,Scholarships and,2202 05 103 UC 31200,0,248,0,0,93
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,05,Language Development,103,Sanskrit Education,STATE_CENTRE,Scholarships and,2202 05 103 UD 31200,0,1,0,0,93
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,05,Language Development,200,Other Languages Education,STATE_EXPENDITURE,Wages,2202 05 200 AA 30200,45,125,150,150,93
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,05,Language Development,200,Other Languages Education,STATE_EXPENDITURE,Payments for,2202 05 200 AA 33300,0,1,1,1,94
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,05,Language Development,200,Other Languages Education,STATE_EXPENDITURE,Festival Advances,2202 05 200 AA 34900,-144,0,0,0,94
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,05,Language Development,200,Other Languages Education,STATE_EXPENDITURE,Prizes and Awards,2202 05 200 AA 35900,0,2,2,2,94
+43,03,Directorate of School Education,2202,GENERAL EDUCATION,05,Language Development,200,Other Languages Education,STATE_EXPENDITURE,Salary Grants,2202 05 200 AA 37900,99628,127333,108134,95521,94
+43,03,Directorate of School Education,2204,SPORTS AND YOUTH SERVICES,00,,101,Physical Education,STATE_EXPENDITURE,Salaries,2204 00 101 AA 30100,10487,13724,13892,14460,94
+43,03,Directorate of School Education,2204,SPORTS AND YOUTH SERVICES,00,,101,Physical Education,STATE_EXPENDITURE,Wages,2204 00 101 AA 30200,0,13,1,13,95
+43,03,Directorate of School Education,2204,SPORTS AND YOUTH SERVICES,00,,101,Physical Education,STATE_EXPENDITURE,Dearness Allowance,2204 00 101 AA 30300,1622,2668,2714,4640,95
+43,03,Directorate of School Education,2204,SPORTS AND YOUTH SERVICES,00,,101,Physical Education,STATE_EXPENDITURE,Travel Expenses,2204 00 101 AA 30400,126,206,181,206,95
+43,03,Directorate of School Education,2204,SPORTS AND YOUTH SERVICES,00,,101,Physical Education,STATE_EXPENDITURE,Office Expenses,2204 00 101 AA 30500,178,291,291,291,95
+43,03,Directorate of School Education,2204,SPORTS AND YOUTH SERVICES,00,,101,Physical Education,STATE_EXPENDITURE,"Rent, Rates and Taxes",2204 00 101 AA 30600,0,107,1,1,95
+43,03,Directorate of School Education,2204,SPORTS AND YOUTH SERVICES,00,,101,Physical Education,STATE_EXPENDITURE,Motor Vehicles,2204 00 101 AA 32100,0,1,1,1,95
+43,03,Directorate of School Education,2204,SPORTS AND YOUTH SERVICES,00,,101,Physical Education,STATE_EXPENDITURE,"Petroleum, Oil and",2204 00 101 AA 34500,0,1,1,1,95
+43,03,Directorate of School Education,2204,SPORTS AND YOUTH SERVICES,00,,101,Physical Education,STATE_EXPENDITURE,Festival Advances,2204 00 101 AA 34900,-54,0,0,0,95
+43,03,Directorate of School Education,2204,SPORTS AND YOUTH SERVICES,00,,101,Physical Education,STATE_EXPENDITURE,Prizes and Awards,2204 00 101 AA 35900,2,4,4,4,95
+43,03,Directorate of School Education,2204,SPORTS AND YOUTH SERVICES,00,,102,Youth Welfare Programmes for Students,STATE_EXPENDITURE,Grants-in-Aid,2204 00 102 AA 30900,695,700,700,800,96
+43,03,Directorate of School Education,2204,SPORTS AND YOUTH SERVICES,00,,102,Youth Welfare Programmes for Students,STATE_CENTRE,Salaries,2204 00 102 UB 30100,3373,3161,3651,4110,96
+43,03,Directorate of School Education,2204,SPORTS AND YOUTH SERVICES,00,,102,Youth Welfare Programmes for Students,STATE_CENTRE,Dearness Allowance,2204 00 102 UB 30300,515,606,606,1036,96
+43,03,Directorate of School Education,2204,SPORTS AND YOUTH SERVICES,00,,102,Youth Welfare Programmes for Students,STATE_CENTRE,Travel Expenses,2204 00 102 UB 30400,34,230,214,285,96
+43,03,Directorate of School Education,2204,SPORTS AND YOUTH SERVICES,00,,102,Youth Welfare Programmes for Students,STATE_CENTRE,Office Expenses,2204 00 102 UB 30500,4,17,17,17,96
+43,03,Directorate of School Education,2204,SPORTS AND YOUTH SERVICES,00,,102,Youth Welfare Programmes for Students,STATE_CENTRE,Motor Vehicles,2204 00 102 UB 32100,0,1,3,3,96
+43,03,Directorate of School Education,2204,SPORTS AND YOUTH SERVICES,00,,102,Youth Welfare Programmes for Students,STATE_CENTRE,Service or Commitment,2204 00 102 UB 34200,0,1,1,1,96
+43,03,Directorate of School Education,2204,SPORTS AND YOUTH SERVICES,00,,102,Youth Welfare Programmes for Students,STATE_CENTRE,"Petroleum, Oil and",2204 00 102 UB 34500,76,121,125,130,97
+43,03,Directorate of School Education,2204,SPORTS AND YOUTH SERVICES,00,,102,Youth Welfare Programmes for Students,STATE_CENTRE,Festival Advances,2204 00 102 UB 34900,-1,0,0,0,97
+43,03,Directorate of School Education,2204,SPORTS AND YOUTH SERVICES,00,,102,Youth Welfare Programmes for Students,STATE_CENTRE,Salaries,2204 00 102 UE 30100,0,7,7,7,97
+43,03,Directorate of School Education,2204,SPORTS AND YOUTH SERVICES,00,,102,Youth Welfare Programmes for Students,STATE_CENTRE,Dearness Allowance,2204 00 102 UE 30300,0,1,1,1,97
+43,03,Directorate of School Education,2204,SPORTS AND YOUTH SERVICES,00,,102,Youth Welfare Programmes for Students,STATE_CENTRE,Travel Expenses,2204 00 102 UE 30400,0,2,2,2,97
+43,03,Directorate of School Education,2204,SPORTS AND YOUTH SERVICES,00,,102,Youth Welfare Programmes for Students,STATE_CENTRE,Office Expenses,2204 00 102 UE 30500,0,2,2,2,97
+43,03,Directorate of School Education,2204,SPORTS AND YOUTH SERVICES,00,,102,Youth Welfare Programmes for Students,STATE_CENTRE,Motor Vehicles,2204 00 102 UE 32100,0,1,1,1,97
+43,03,Directorate of School Education,2204,SPORTS AND YOUTH SERVICES,00,,102,Youth Welfare Programmes for Students,STATE_CENTRE,Service or Commitment,2204 00 102 UE 34200,0,1,1,1,97
+43,03,Directorate of School Education,2204,SPORTS AND YOUTH SERVICES,00,,102,Youth Welfare Programmes for Students,STATE_CENTRE,"Petroleum, Oil and",2204 00 102 UE 34500,0,1,1,1,98
+43,03,Directorate of School Education,2204,SPORTS AND YOUTH SERVICES,00,,793,Special Central Assistance for Scheduled Caste Component Plan Schemes Shared between,STATE_CENTRE,Service or Commitment,2204 00 793 UB 34200,0,1,1,1,98
+43,03,Directorate of School Education,2204,SPORTS AND YOUTH SERVICES,00,,793,Special Central Assistance for Scheduled Caste Component Plan Schemes Shared between,STATE_CENTRE,Service or Commitment,2204 00 793 UD 34200,0,1,1,1,98
+43,03,Directorate of School Education,2204,SPORTS AND YOUTH SERVICES,00,,794,Special Central Assistance for Tribal Sub-Plan Schemes Shared between,STATE_CENTRE,Service or Commitment,2204 00 794 UB 34200,0,1,1,1,99
+43,03,Directorate of School Education,2204,SPORTS AND YOUTH SERVICES,00,,794,Special Central Assistance for Tribal Sub-Plan Schemes Shared between,STATE_CENTRE,Service or Commitment,2204 00 794 UD 34200,0,1,1,1,99
+43,03,Directorate of School Education,2225,"WELFARE OF SCHEDULED CASTE, SCHEDULED TRIBES, OTHER BACKWARD CLASSES AND MINORITIES",01,Welfare of Scheduled Castes,789,Special Component Plan for Scheduled Castes,STATE_EXPENDITURE,Cost of Books/Note,2225 01 789 JD 36800,285000,135000,604000,216000,99
+43,03,Directorate of School Education,2225,"WELFARE OF SCHEDULED CASTE, SCHEDULED TRIBES, OTHER BACKWARD CLASSES AND MINORITIES",01,Welfare of Scheduled Castes,789,Special Component Plan for Scheduled Castes,STATE_EXPENDITURE,Materials and Supplies,2225 01 789 JF 32400,104000,104000,203713,146621,100
+43,03,Directorate of School Education,2225,"WELFARE OF SCHEDULED CASTE, SCHEDULED TRIBES, OTHER BACKWARD CLASSES AND MINORITIES",02,Welfare of Scheduled Tribes,796,Tribal Area Sub-Plan,STATE_EXPENDITURE,Cost of Books/Note,2225 02 796 KB 36800,0,0,0,12000,100
+43,03,Directorate of School Education,2235,SOCIAL SECURITY AND WELFARE,60,Other Social Security and Welfare Programmes,200,Other Programmes,STATE_EXPENDITURE,Contributions,2235 60 200 BF 31000,10479,16000,16000,16000,100
+43,03,Directorate of School Education,2235,SOCIAL SECURITY AND WELFARE,60,Other Social Security and Welfare Programmes,200,Other Programmes,STATE_EXPENDITURE,Contributions,2235 60 200 DH 31000,400,1600,1600,1600,101
+43,03,Directorate of School Education,4202,"CAPITAL OUTLAY ON EDUCATION, SPORTS, ART AND CULTURE",01,General Education,202,Secondary Education,STATE_EXPENDITURE,Major Works,4202 01 202 JG 41600,1442028,1106406,1106406,3706072,101
+43,03,Directorate of School Education,4202,"CAPITAL OUTLAY ON EDUCATION, SPORTS, ART AND CULTURE",01,General Education,202,Secondary Education,STATE_EXPENDITURE,Major Works,4202 01 202 JO 41600,195000,0,0,0,101
+43,03,Directorate of School Education,4202,"CAPITAL OUTLAY ON EDUCATION, SPORTS, ART AND CULTURE",01,General Education,202,Secondary Education,STATE_CENTRE,Major Works,4202 01 202 UB 41600,0,1,1,1,102
+43,03,Directorate of School Education,4202,"CAPITAL OUTLAY ON EDUCATION, SPORTS, ART AND CULTURE",01,General Education,202,Secondary Education,STATE_CENTRE,Major Works,4202 01 202 UC 41600,0,1,1,1,102
+43,03,Directorate of School Education,4202,"CAPITAL OUTLAY ON EDUCATION, SPORTS, ART AND CULTURE",01,General Education,789,Special Component Plan for Scheduled Castes,STATE_EXPENDITURE,Major Works,4202 01 789 JA 41600,164637,247049,247049,854997,102
+43,03,Directorate of School Education,4202,"CAPITAL OUTLAY ON EDUCATION, SPORTS, ART AND CULTURE",01,General Education,796,Tribal Area Sub-Plan,STATE_EXPENDITURE,Major Works,4202 01 796 JA 41600,26009,65759,58225,59248,103
+43,04,Directorate of Government Examination,2202,GENERAL EDUCATION,02,Secondary Education,108,Examinations,STATE_EXPENDITURE,Salaries,2202 02 108 AA 30100,191306,268865,187482,194692,107
+43,04,Directorate of Government Examination,2202,GENERAL EDUCATION,02,Secondary Education,108,Examinations,STATE_EXPENDITURE,Dearness Allowance,2202 02 108 AA 30300,28868,54473,37734,64532,107
+43,04,Directorate of Government Examination,2202,GENERAL EDUCATION,02,Secondary Education,108,Examinations,STATE_EXPENDITURE,Travel Expenses,2202 02 108 AA 30400,3489,11540,8655,10100,107
+43,04,Directorate of Government Examination,2202,GENERAL EDUCATION,02,Secondary Education,108,Examinations,STATE_EXPENDITURE,Office Expenses,2202 02 108 AA 30500,64482,57871,58231,57863,107
+43,04,Directorate of Government Examination,2202,GENERAL EDUCATION,02,Secondary Education,108,Examinations,STATE_EXPENDITURE,"Rent, Rates and Taxes",2202 02 108 AA 30600,530,544,546,546,107
+43,04,Directorate of Government Examination,2202,GENERAL EDUCATION,02,Secondary Education,108,Examinations,STATE_EXPENDITURE,Advertising and,2202 02 108 AA 30800,0,255,255,255,108
+43,04,Directorate of Government Examination,2202,GENERAL EDUCATION,02,Secondary Education,108,Examinations,STATE_EXPENDITURE,Machinery and,2202 02 108 AA 31900,0,1,1,1,108
+43,04,Directorate of Government Examination,2202,GENERAL EDUCATION,02,Secondary Education,108,Examinations,STATE_EXPENDITURE,Motor Vehicles,2202 02 108 AA 32100,108,51,51,51,108
+43,04,Directorate of Government Examination,2202,GENERAL EDUCATION,02,Secondary Education,108,Examinations,STATE_EXPENDITURE,Payments for,2202 02 108 AA 33300,258022,711127,403380,711218,108
+43,04,Directorate of Government Examination,2202,GENERAL EDUCATION,02,Secondary Education,108,Examinations,STATE_EXPENDITURE,"Petroleum, Oil and",2202 02 108 AA 34500,385,1043,1043,1043,108
+43,04,Directorate of Government Examination,2202,GENERAL EDUCATION,02,Secondary Education,108,Examinations,STATE_EXPENDITURE,Festival Advances,2202 02 108 AA 34900,-211,0,0,0,108
+43,04,Directorate of Government Examination,2202,GENERAL EDUCATION,02,Secondary Education,108,Examinations,STATE_EXPENDITURE,Compensation Charged,2202 02 108 AA 35100,0,1,1,1,108
+43,04,Directorate of Government Examination,2202,GENERAL EDUCATION,02,Secondary Education,108,Examinations,STATE_EXPENDITURE,Voted,2202 02 108 AA 35100,0,1,1,1,108
+43,04,Directorate of Government Examination,2202,GENERAL EDUCATION,02,Secondary Education,108,Examinations,STATE_EXPENDITURE,Prizes and Awards,2202 02 108 AA 35900,8,20,20,20,108
+43,04,Directorate of Government Examination,2202,GENERAL EDUCATION,02,Secondary Education,108,Examinations,STATE_EXPENDITURE,Lands Charged,2202 02 108 AA 36400,0,1,1,1,109
+43,04,Directorate of Government Examination,2202,GENERAL EDUCATION,02,Secondary Education,108,Examinations,STATE_EXPENDITURE,Printing Charges,2202 02 108 AA 37100,70000,150200,130000,150200,109
+43,04,Directorate of Government Examination,2202,GENERAL EDUCATION,02,Secondary Education,108,Examinations,STATE_EXPENDITURE,Transport Charges,2202 02 108 AA 37300,45718,76000,66000,76000,109
+43,04,Directorate of Government Examination,2202,GENERAL EDUCATION,02,Secondary Education,108,Examinations,STATE_EXPENDITURE,Computer and,2202 02 108 AA 37600,14819,15126,15126,15126,109
+43,04,Directorate of Government Examination,2202,GENERAL EDUCATION,02,Secondary Education,108,Examinations,STATE_EXPENDITURE,Deduct-Recoveries,2202 02 108 AA 37700,-448,0,0,0,109
+43,04,Directorate of Government Examination,4202,"CAPITAL OUTLAY ON EDUCATION, SPORTS, ART AND CULTURE",01,General Education,202,Secondary Education,STATE_EXPENDITURE,Major Works,4202 01 202 JH 41600,0,0,367,0,109
+43,05,Directorate of Public Libraries,2205,ART AND CULTURE,00,,105,Public Libraries,STATE_EXPENDITURE,Salaries,2205 00 105 AA 30100,13190,13830,17234,14542,114
+43,05,Directorate of Public Libraries,2205,ART AND CULTURE,00,,105,Public Libraries,STATE_EXPENDITURE,Dearness Allowance,2205 00 105 AA 30300,1984,2760,3456,6627,114
+43,05,Directorate of Public Libraries,2205,ART AND CULTURE,00,,105,Public Libraries,STATE_EXPENDITURE,Travel Expenses,2205 00 105 AA 30400,2,100,100,100,114
+43,05,Directorate of Public Libraries,2205,ART AND CULTURE,00,,105,Public Libraries,STATE_EXPENDITURE,Office Expenses,2205 00 105 AA 30500,472,760,690,710,114
+43,05,Directorate of Public Libraries,2205,ART AND CULTURE,00,,105,Public Libraries,STATE_EXPENDITURE,Maintenance,2205 00 105 AA 31800,0,1,100000,278223,114
+43,05,Directorate of Public Libraries,2205,ART AND CULTURE,00,,105,Public Libraries,STATE_EXPENDITURE,Machinery and,2205 00 105 AA 31900,0,0,1,1,114
+43,05,Directorate of Public Libraries,2205,ART AND CULTURE,00,,105,Public Libraries,STATE_EXPENDITURE,Payments for,2205 00 105 AA 33300,0,50,50,50,114
+43,05,Directorate of Public Libraries,2205,ART AND CULTURE,00,,105,Public Libraries,STATE_EXPENDITURE,Festival Advances,2205 00 105 AA 34900,-276,0,0,0,115
+43,05,Directorate of Public Libraries,2205,ART AND CULTURE,00,,105,Public Libraries,STATE_EXPENDITURE,Compensation Charged,2205 00 105 AA 35100,0,1,1,1,115
+43,05,Directorate of Public Libraries,2205,ART AND CULTURE,00,,105,Public Libraries,STATE_EXPENDITURE,Prizes and Awards,2205 00 105 AA 35900,0,1,1,1,115
+43,05,Directorate of Public Libraries,2205,ART AND CULTURE,00,,105,Public Libraries,STATE_EXPENDITURE,Lands Charged,2205 00 105 AA 36400,0,1,1,1,115
+43,05,Directorate of Public Libraries,2205,ART AND CULTURE,00,,105,Public Libraries,STATE_EXPENDITURE,Voted,2205 00 105 AA 36400,0,0,1,1,115
+43,05,Directorate of Public Libraries,2205,ART AND CULTURE,00,,105,Public Libraries,STATE_EXPENDITURE,Computer and,2205 00 105 AA 37600,100,100,101,100,115
+43,05,Directorate of Public Libraries,2205,ART AND CULTURE,00,,105,Public Libraries,STATE_EXPENDITURE,Salaries,2205 00 105 AB 30100,22120,28244,23284,29605,115
+43,05,Directorate of Public Libraries,2205,ART AND CULTURE,00,,105,Public Libraries,STATE_EXPENDITURE,Dearness Allowance,2205 00 105 AB 30300,3271,5583,4344,9713,115
+43,05,Directorate of Public Libraries,2205,ART AND CULTURE,00,,105,Public Libraries,STATE_EXPENDITURE,Travel Expenses,2205 00 105 AB 30400,4,20,10,10,116
+43,05,Directorate of Public Libraries,2205,ART AND CULTURE,00,,105,Public Libraries,STATE_EXPENDITURE,Maintenance,2205 00 105 AB 31800,0,0,20001,11951,116
+43,05,Directorate of Public Libraries,2205,ART AND CULTURE,00,,105,Public Libraries,STATE_EXPENDITURE,Festival Advances,2205 00 105 AB 34900,6,0,0,0,116
+43,05,Directorate of Public Libraries,2205,ART AND CULTURE,00,,105,Public Libraries,STATE_EXPENDITURE,Prizes and Awards,2205 00 105 AB 35900,0,1,1,1,116
+43,05,Directorate of Public Libraries,2205,ART AND CULTURE,00,,105,Public Libraries,STATE_EXPENDITURE,Salaries,2205 00 105 AF 30100,1039078,1110170,1095481,1137408,116
+43,05,Directorate of Public Libraries,2205,ART AND CULTURE,00,,105,Public Libraries,STATE_EXPENDITURE,Wages,2205 00 105 AF 30200,0,1,1,1,116
+43,05,Directorate of Public Libraries,2205,ART AND CULTURE,00,,105,Public Libraries,STATE_EXPENDITURE,Dearness Allowance,2205 00 105 AF 30300,161204,228346,225844,383242,116
+43,05,Directorate of Public Libraries,2205,ART AND CULTURE,00,,105,Public Libraries,STATE_EXPENDITURE,Travel Expenses,2205 00 105 AF 30400,193,774,561,773,116
+43,05,Directorate of Public Libraries,2205,ART AND CULTURE,00,,105,Public Libraries,STATE_EXPENDITURE,Grants-in-Aid,2205 00 105 AF 30900,762,100,100,1,116
+43,05,Directorate of Public Libraries,2205,ART AND CULTURE,00,,105,Public Libraries,STATE_EXPENDITURE,Festival Advances,2205 00 105 AF 34900,-795,0,0,0,116
+43,05,Directorate of Public Libraries,2205,ART AND CULTURE,00,,105,Public Libraries,STATE_EXPENDITURE,Prizes and Awards,2205 00 105 AF 35900,76,1,44,1,117
+43,05,Directorate of Public Libraries,2205,ART AND CULTURE,00,,105,Public Libraries,STATE_EXPENDITURE,Grants-in-Aid,2205 00 105 AW 30900,15782,7500,8242,7500,117
+43,05,Directorate of Public Libraries,2205,ART AND CULTURE,00,,105,Public Libraries,STATE_EXPENDITURE,Grants-in-Aid,2205 00 105 AX 30900,2370,2178,2440,2440,117
+43,05,Directorate of Public Libraries,2205,ART AND CULTURE,00,,105,Public Libraries,STATE_EXPENDITURE,Salaries,2205 00 105 AY 30100,0,0,0,4,117
+43,05,Directorate of Public Libraries,2205,ART AND CULTURE,00,,105,Public Libraries,STATE_EXPENDITURE,Dearness Allowance,2205 00 105 AY 30300,0,0,0,1,117
+43,05,Directorate of Public Libraries,2205,ART AND CULTURE,00,,105,Public Libraries,STATE_EXPENDITURE,Grants-in-Aid,2205 00 105 AY 30900,26517,0,1909,1,117
+43,05,Directorate of Public Libraries,2205,ART AND CULTURE,00,,105,Public Libraries,STATE_EXPENDITURE,Cost of Books/Note,2205 00 105 AY 36800,0,0,0,30351,117
+43,05,Directorate of Public Libraries,2205,ART AND CULTURE,00,,105,Public Libraries,STATE_EXPENDITURE,Computer and,2205 00 105 AY 37600,0,0,0,8649,117
+43,05,Directorate of Public Libraries,2205,ART AND CULTURE,00,,105,Public Libraries,STATE_EXPENDITURE,Other Charges,2205 00 105 BA 33400,0,0,1,99999,118
+43,05,Directorate of Public Libraries,2205,ART AND CULTURE,00,,105,Public Libraries,STATE_EXPENDITURE,Computer and,2205 00 105 BA 37600,0,0,1,49999,118
+43,05,Directorate of Public Libraries,2205,ART AND CULTURE,00,,105,Public Libraries,STATE_EXPENDITURE,Grants-in-Aid,2205 00 105 JM 30900,7500,1,1,7500,118
+43,05,Directorate of Public Libraries,2205,ART AND CULTURE,00,,105,Public Libraries,STATE_EXPENDITURE,Training,2205 00 105 JO 37200,0,2000,1,1,118
+43,05,Directorate of Public Libraries,2205,ART AND CULTURE,00,,105,Public Libraries,STATE_EXPENDITURE,Computer and,2205 00 105 JO 37600,0,0,0,1,118
+43,05,Directorate of Public Libraries,2205,ART AND CULTURE,00,,902,Deduct - Amount met from State Innovation Fund,STATE_EXPENDITURE,Inter-Account Transfers,2205 00 902 JD 33000,0,-2000,0,0,119
+43,05,Directorate of Public Libraries,4202,"CAPITAL OUTLAY ON EDUCATION, SPORTS, ART AND CULTURE",04,Art and Culture,105,Public Libraries,STATE_EXPENDITURE,Major Works,4202 04 105 AA 41600,0,0,300000,690000,119
+43,05,Directorate of Public Libraries,4202,"CAPITAL OUTLAY ON EDUCATION, SPORTS, ART AND CULTURE",04,Art and Culture,105,Public Libraries,STATE_EXPENDITURE,Major Works,4202 04 105 JC 41600,0,1,1,103200,119
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,04,Adult Education,001,Direction and Administration,STATE_EXPENDITURE,Salaries,2202 04 001 AA 30100,13445,14626,13865,14607,123
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,04,Adult Education,001,Direction and Administration,STATE_EXPENDITURE,Wages,2202 04 001 AA 30200,1,22,0,0,123
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,04,Adult Education,001,Direction and Administration,STATE_EXPENDITURE,Dearness Allowance,2202 04 001 AA 30300,2048,2931,2779,4819,123
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,04,Adult Education,001,Direction and Administration,STATE_EXPENDITURE,Travel Expenses,2202 04 001 AA 30400,74,105,76,101,123
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,04,Adult Education,001,Direction and Administration,STATE_EXPENDITURE,Office Expenses,2202 04 001 AA 30500,321,705,535,535,123
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,04,Adult Education,001,Direction and Administration,STATE_EXPENDITURE,"Rent, Rates and Taxes",2202 04 001 AA 30600,59,110,110,110,123
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,04,Adult Education,001,Direction and Administration,STATE_EXPENDITURE,Motor Vehicles,2202 04 001 AA 32100,2,2,2,2,124
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,04,Adult Education,001,Direction and Administration,STATE_EXPENDITURE,Payments for,2202 04 001 AA 33300,1140,1206,1175,1175,124
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,04,Adult Education,001,Direction and Administration,STATE_EXPENDITURE,"Petroleum, Oil and",2202 04 001 AA 34500,229,230,320,320,124
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,04,Adult Education,001,Direction and Administration,STATE_EXPENDITURE,Festival Advances,2202 04 001 AA 34900,2,0,0,0,124
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,04,Adult Education,001,Direction and Administration,STATE_EXPENDITURE,Compensation Charged,2202 04 001 AA 35100,0,1,1,1,124
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,04,Adult Education,001,Direction and Administration,STATE_EXPENDITURE,Lands Charged,2202 04 001 AA 36400,0,1,1,1,124
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,04,Adult Education,001,Direction and Administration,STATE_EXPENDITURE,Computer and,2202 04 001 AA 37600,25,20,20,20,124
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,04,Adult Education,200,Other Adult Education Programmes,STATE_EXPENDITURE,Grants-in-Aid,2202 04 200 JP 30900,0,0,1,1,125
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,04,Adult Education,200,Other Adult Education Programmes,STATE_EXPENDITURE,Grants-in-Aid,2202 04 200 JQ 30900,31145,0,1,1,125
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,04,Adult Education,200,Other Adult Education Programmes,STATE_CENTRE,Grants-in-Aid,2202 04 200 UC 30900,49827,31185,1,0,125
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,04,Adult Education,200,Other Adult Education Programmes,STATE_CENTRE,Grants-in-Aid,2202 04 200 UD 30900,0,20790,1,0,125
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,04,Adult Education,200,Other Adult Education Programmes,STATE_CENTRE,Grants-in-Aid,2202 04 200 UE 30900,0,0,0,31185,125
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,04,Adult Education,200,Other Adult Education Programmes,STATE_CENTRE,Grants-in-Aid,2202 04 200 UF 30900,0,0,0,20790,126
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,04,Adult Education,789,Special Component Plan for Scheduled Castes Schemes Shared between,STATE_CENTRE,Grants-in-Aid,2202 04 789 UB 30900,14380,9000,1,0,126
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,04,Adult Education,789,Special Component Plan for Scheduled Castes Schemes Shared between,STATE_CENTRE,Grants-in-Aid,2202 04 789 UC 30900,0,6000,1,0,126
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,04,Adult Education,789,Special Component Plan for Scheduled Castes Schemes Shared between,STATE_CENTRE,Grants-in-Aid,2202 04 789 UD 30900,0,0,0,9000,126
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,04,Adult Education,789,Special Component Plan for Scheduled Castes Schemes Shared between,STATE_CENTRE,Grants-in-Aid,2202 04 789 UE 30900,0,0,0,6000,126
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,04,Adult Education,796,Tribal Area Sub-Plan Schemes Shared between,STATE_CENTRE,Grants-in-Aid,2202 04 796 UB 30900,7693,4815,1,0,127
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,04,Adult Education,796,Tribal Area Sub-Plan Schemes Shared between,STATE_CENTRE,Grants-in-Aid,2202 04 796 UC 30900,0,3210,1,0,127
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,04,Adult Education,796,Tribal Area Sub-Plan Schemes Shared between,STATE_CENTRE,Grants-in-Aid,2202 04 796 UD 30900,0,0,0,4815,127
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,04,Adult Education,796,Tribal Area Sub-Plan Schemes Shared between,STATE_CENTRE,Grants-in-Aid,2202 04 796 UE 30900,0,0,0,3210,127
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,02,Secondary Education,004,Research and Training,STATE_EXPENDITURE,Salaries,2202 02 004 AA 30100,23996,26181,24753,19471,132
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,02,Secondary Education,004,Research and Training,STATE_EXPENDITURE,Wages,2202 02 004 AA 30200,0,1,1,1,132
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,02,Secondary Education,004,Research and Training,STATE_EXPENDITURE,Dearness Allowance,2202 02 004 AA 30300,3673,5294,4974,8506,132
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,02,Secondary Education,004,Research and Training,STATE_EXPENDITURE,Travel Expenses,2202 02 004 AA 30400,157,411,328,411,132
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,02,Secondary Education,004,Research and Training,STATE_EXPENDITURE,Office Expenses,2202 02 004 AA 30500,1602,2140,1939,2150,132
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,02,Secondary Education,004,Research and Training,STATE_EXPENDITURE,Publications,2202 02 004 AA 30700,10,10,10,10,132
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,02,Secondary Education,004,Research and Training,STATE_EXPENDITURE,Advertising and,2202 02 004 AA 30800,406,700,700,700,132
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,02,Secondary Education,004,Research and Training,STATE_EXPENDITURE,Motor Vehicles,2202 02 004 AA 32100,0,1,1,1,133
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,02,Secondary Education,004,Research and Training,STATE_EXPENDITURE,Payments for,2202 02 004 AA 33300,0,51,51,51,133
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,02,Secondary Education,004,Research and Training,STATE_EXPENDITURE,"Petroleum, Oil and",2202 02 004 AA 34500,220,371,371,371,133
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,02,Secondary Education,004,Research and Training,STATE_EXPENDITURE,"Clothing, Tentage and",2202 02 004 AA 34600,0,10,10,10,133
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,02,Secondary Education,004,Research and Training,STATE_EXPENDITURE,Festival Advances,2202 02 004 AA 34900,7,0,0,0,133
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,02,Secondary Education,004,Research and Training,STATE_EXPENDITURE,Prizes and Awards,2202 02 004 AA 35900,115,150,150,150,133
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,02,Secondary Education,004,Research and Training,STATE_EXPENDITURE,Printing Charges,2202 02 004 AA 37100,307,1075,806,1075,133
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,02,Secondary Education,004,Research and Training,STATE_EXPENDITURE,Training,2202 02 004 AA 37200,0,1,1,0,133
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,02,Secondary Education,004,Research and Training,STATE_EXPENDITURE,Computer and,2202 02 004 AA 37600,60,60,60,60,133
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,02,Secondary Education,004,Research and Training,STATE_EXPENDITURE,Salaries,2202 02 004 AB 30100,3244,5676,5360,4120,133
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,02,Secondary Education,004,Research and Training,STATE_EXPENDITURE,Dearness Allowance,2202 02 004 AB 30300,479,1152,1081,1850,134
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,02,Secondary Education,004,Research and Training,STATE_EXPENDITURE,Travel Expenses,2202 02 004 AB 30400,0,5,4,5,134
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,02,Secondary Education,004,Research and Training,STATE_EXPENDITURE,Office Expenses,2202 02 004 AB 30500,82,129,103,129,134
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,02,Secondary Education,004,Research and Training,STATE_EXPENDITURE,"Rent, Rates and Taxes",2202 02 004 AB 30600,0,1,1,1,134
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,02,Secondary Education,004,Research and Training,STATE_EXPENDITURE,Motor Vehicles,2202 02 004 AB 32100,0,1,1,1,134
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,02,Secondary Education,004,Research and Training,STATE_EXPENDITURE,Festival Advances,2202 02 004 AB 34900,10,0,0,0,134
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,02,Secondary Education,004,Research and Training,STATE_EXPENDITURE,Travel Expenses,2202 02 004 AE 30400,0,2,2,2,134
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,02,Secondary Education,004,Research and Training,STATE_EXPENDITURE,Office Expenses,2202 02 004 AE 30500,0,1,1,1,134
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,02,Secondary Education,004,Research and Training,STATE_EXPENDITURE,Computer and,2202 02 004 AE 37600,0,1,1,1,134
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,02,Secondary Education,004,Research and Training,STATE_EXPENDITURE,Training,2202 02 004 JJ 37200,5568,11642,5821,1,134
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,02,Secondary Education,105,Teachers' Training,STATE_EXPENDITURE,Salaries,2202 02 105 AA 30100,19080,20969,19795,26249,135
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,02,Secondary Education,105,Teachers' Training,STATE_EXPENDITURE,Wages,2202 02 105 AA 30200,0,1,1,1,135
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,02,Secondary Education,105,Teachers' Training,STATE_EXPENDITURE,Dearness Allowance,2202 02 105 AA 30300,2966,4363,4098,7009,135
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,02,Secondary Education,105,Teachers' Training,STATE_EXPENDITURE,Travel Expenses,2202 02 105 AA 30400,42,466,372,466,135
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,02,Secondary Education,105,Teachers' Training,STATE_EXPENDITURE,Office Expenses,2202 02 105 AA 30500,244,735,659,726,135
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,02,Secondary Education,105,Teachers' Training,STATE_EXPENDITURE,Festival Advances,2202 02 105 AA 34900,-31,0,0,0,135
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,02,Secondary Education,105,Teachers' Training,STATE_EXPENDITURE,Computer and,2202 02 105 AA 37600,12,18,18,18,135
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,02,Secondary Education,105,Teachers' Training,STATE_EXPENDITURE,Salary Grants,2202 02 105 AB 37900,3852,4149,4387,4589,136
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,02,Secondary Education,105,Teachers' Training,STATE_EXPENDITURE,Grants-in-Aid,2202 02 105 AC 30900,4000,4000,4000,4000,136
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,02,Secondary Education,105,Teachers' Training,STATE_EXPENDITURE,Grants-in-Aid,2202 02 105 AE 30900,26580,32000,32000,32000,136
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,02,Secondary Education,105,Teachers' Training,STATE_EXPENDITURE,Salaries,2202 02 105 AF 30100,6952,8115,7662,9853,136
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,02,Secondary Education,105,Teachers' Training,STATE_EXPENDITURE,Wages,2202 02 105 AF 30200,0,1,1,1,136
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,02,Secondary Education,105,Teachers' Training,STATE_EXPENDITURE,Dearness Allowance,2202 02 105 AF 30300,1088,1647,1547,2645,137
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,02,Secondary Education,105,Teachers' Training,STATE_EXPENDITURE,Travel Expenses,2202 02 105 AF 30400,0,20,16,20,137
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,02,Secondary Education,105,Teachers' Training,STATE_EXPENDITURE,Office Expenses,2202 02 105 AF 30500,8,10,8,10,137
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,02,Secondary Education,105,Teachers' Training,STATE_EXPENDITURE,Festival Advances,2202 02 105 AF 34900,3,0,0,0,137
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,02,Secondary Education,105,Teachers' Training,STATE_CENTRE,Salaries,2202 02 105 UA 30100,899387,368921,470042,492704,137
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,02,Secondary Education,105,Teachers' Training,STATE_CENTRE,Wages,2202 02 105 UA 30200,524,330,413,330,137
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,02,Secondary Education,105,Teachers' Training,STATE_CENTRE,Dearness Allowance,2202 02 105 UA 30300,127104,78767,96404,110692,137
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,02,Secondary Education,105,Teachers' Training,STATE_CENTRE,Travel Expenses,2202 02 105 UA 30400,1454,1812,1697,1812,137
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,02,Secondary Education,105,Teachers' Training,STATE_CENTRE,Office Expenses,2202 02 105 UA 30500,1753,1331,1614,1414,137
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,02,Secondary Education,105,Teachers' Training,STATE_CENTRE,"Rent, Rates and Taxes",2202 02 105 UA 30600,27,24,48,25,138
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,02,Secondary Education,105,Teachers' Training,STATE_CENTRE,Machinery and,2202 02 105 UA 31900,0,0,1,1,138
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,02,Secondary Education,105,Teachers' Training,STATE_CENTRE,Festival Advances,2202 02 105 UA 34900,131,0,0,0,138
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,02,Secondary Education,105,Teachers' Training,STATE_CENTRE,Prizes and Awards,2202 02 105 UA 35900,10,36,44,36,138
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,02,Secondary Education,105,Teachers' Training,STATE_CENTRE,Training,2202 02 105 UA 37200,173990,7183,1,1,138
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,02,Secondary Education,105,Teachers' Training,STATE_CENTRE,Computer and,2202 02 105 UA 37600,68,47,57,47,138
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,02,Secondary Education,105,Teachers' Training,STATE_CENTRE,Salaries,2202 02 105 UB 30100,45000,25520,16064,14186,138
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,02,Secondary Education,105,Teachers' Training,STATE_CENTRE,Dearness Allowance,2202 02 105 UB 30300,5603,5260,3745,10264,138
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,02,Secondary Education,105,Teachers' Training,STATE_CENTRE,Travel Expenses,2202 02 105 UB 30400,0,6,3,6,138
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,02,Secondary Education,105,Teachers' Training,STATE_CENTRE,Festival Advances,2202 02 105 UB 34900,12,0,0,0,139
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,02,Secondary Education,105,Teachers' Training,STATE_CENTRE,Salaries,2202 02 105 UC 30100,0,245949,160144,140699,139
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,02,Secondary Education,105,Teachers' Training,STATE_CENTRE,Wages,2202 02 105 UC 30200,0,220,137,220,139
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,02,Secondary Education,105,Teachers' Training,STATE_CENTRE,Dearness Allowance,2202 02 105 UC 30300,0,52511,37397,102492,139
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,02,Secondary Education,105,Teachers' Training,STATE_CENTRE,Travel Expenses,2202 02 105 UC 30400,0,1208,571,1208,139
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,02,Secondary Education,105,Teachers' Training,STATE_CENTRE,Office Expenses,2202 02 105 UC 30500,0,888,534,916,139
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,02,Secondary Education,105,Teachers' Training,STATE_CENTRE,"Rent, Rates and Taxes",2202 02 105 UC 30600,0,16,16,17,139
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,02,Secondary Education,105,Teachers' Training,STATE_CENTRE,Prizes and Awards,2202 02 105 UC 35900,0,24,16,24,140
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,02,Secondary Education,105,Teachers' Training,STATE_CENTRE,Training,2202 02 105 UC 37200,0,4789,1,1,140
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,02,Secondary Education,105,Teachers' Training,STATE_CENTRE,Computer and,2202 02 105 UC 37600,0,31,21,31,140
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,02,Secondary Education,105,Teachers' Training,STATE_CENTRE,Salaries,2202 02 105 UD 30100,0,17012,11114,9813,140
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,02,Secondary Education,105,Teachers' Training,STATE_CENTRE,Dearness Allowance,2202 02 105 UD 30300,0,3507,2497,6844,140
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,02,Secondary Education,105,Teachers' Training,STATE_CENTRE,Travel Expenses,2202 02 105 UD 30400,0,4,2,4,140
+43,06,Directorate of Non-Formal and Adult Education,2202,GENERAL EDUCATION,02,Secondary Education,911,Deduct - Recoveries of Overpayments,STATE_EXPENDITURE,Deduct-Recoveries,2202 02 911 AD 37700,-11770,0,0,0,141
+43,06,Directorate of Non-Formal and Adult Education,4202,"CAPITAL OUTLAY ON EDUCATION, SPORTS, ART AND CULTURE",01,General Education,202,Secondary Education Schemes Shared between,STATE_CENTRE,Major Works,4202 01 202 UA 41600,67441,4721,19568,28753,141
+43,06,Directorate of Non-Formal and Adult Education,4202,"CAPITAL OUTLAY ON EDUCATION, SPORTS, ART AND CULTURE",01,General Education,202,Secondary Education Schemes Shared between,STATE_CENTRE,Major Works,4202 01 202 UD 41600,0,3148,5903,7370,141
+43,08,Samagra Shiksha Abhiyan,2202,GENERAL EDUCATION,01,Elementary Education,101,Government Primary Schools,STATE_EXPENDITURE,Grants-in-Aid,2202 01 101 DD 30900,0,0,500000,2000000,145
+43,08,Samagra Shiksha Abhiyan,2202,GENERAL EDUCATION,01,Elementary Education,113,Samagra Shiksha Schemes Shared between,STATE_CENTRE,Grants-in-Aid,2202 01 113 UA 30900,15413515,10701032,9072480,10214660,145
+43,08,Samagra Shiksha Abhiyan,2202,GENERAL EDUCATION,01,Elementary Education,113,Samagra Shiksha Schemes Shared between,STATE_CENTRE,Grants-in-Aid,2202 01 113 UD 30900,0,7134021,6048320,6809772,145
+43,08,Samagra Shiksha Abhiyan,2202,GENERAL EDUCATION,01,Elementary Education,113,Samagra Shiksha Schemes Shared between,STATE_CENTRE,Grants-in-Aid,2202 01 113 UG 30900,0,0,0,1,146
+43,08,Samagra Shiksha Abhiyan,2202,GENERAL EDUCATION,01,Elementary Education,113,Samagra Shiksha Schemes Shared between,STATE_CENTRE,Grants-in-Aid,2202 01 113 UH 30900,0,0,0,1,146
+43,08,Samagra Shiksha Abhiyan,2202,GENERAL EDUCATION,01,Elementary Education,793,Special Central Assistance for Scheduled Caste Component Plan Schemes Shared between,STATE_CENTRE,Grants-in-Aid,2202 01 793 UA 30900,5109279,3547183,3007350,3385960,146
+43,08,Samagra Shiksha Abhiyan,2202,GENERAL EDUCATION,01,Elementary Education,793,Special Central Assistance for Scheduled Caste Component Plan Schemes Shared between,STATE_CENTRE,Grants-in-Aid,2202 01 793 UB 30900,0,2364789,2004900,2257307,147
+43,08,Samagra Shiksha Abhiyan,2202,GENERAL EDUCATION,01,Elementary Education,793,Special Central Assistance for Scheduled Caste Component Plan Schemes Shared between,STATE_CENTRE,Grants-in-Aid,2202 01 793 UE 30900,0,0,0,1,147
+43,08,Samagra Shiksha Abhiyan,2202,GENERAL EDUCATION,01,Elementary Education,793,Special Central Assistance for Scheduled Caste Component Plan Schemes Shared between,STATE_CENTRE,Grants-in-Aid,2202 01 793 UF 30900,0,0,0,1,147
+43,08,Samagra Shiksha Abhiyan,2202,GENERAL EDUCATION,01,Elementary Education,794,Special Central Assistance for Tribal Sub-Plan Schemes Shared between,STATE_CENTRE,Grants-in-Aid,2202 01 794 UA 30900,374054,259691,220170,247888,148
+43,08,Samagra Shiksha Abhiyan,2202,GENERAL EDUCATION,01,Elementary Education,794,Special Central Assistance for Tribal Sub-Plan Schemes Shared between,STATE_CENTRE,Grants-in-Aid,2202 01 794 UB 30900,0,173128,146780,165259,148
+43,08,Samagra Shiksha Abhiyan,2202,GENERAL EDUCATION,01,Elementary Education,794,Special Central Assistance for Tribal Sub-Plan Schemes Shared between,STATE_CENTRE,Grants-in-Aid,2202 01 794 UE 30900,0,0,0,1,148
+43,08,Samagra Shiksha Abhiyan,2202,GENERAL EDUCATION,01,Elementary Education,794,Special Central Assistance for Tribal Sub-Plan Schemes Shared between,STATE_CENTRE,Grants-in-Aid,2202 01 794 UF 30900,0,0,0,1,148
+43,08,Samagra Shiksha Abhiyan,2202,GENERAL EDUCATION,02,Secondary Education,113,Samagra Shiksha Schemes Shared between,STATE_CENTRE,Grants-in-Aid,2202 02 113 UB 30900,1466231,1076320,273013,466179,149
+43,08,Samagra Shiksha Abhiyan,2202,GENERAL EDUCATION,02,Secondary Education,113,Samagra Shiksha Schemes Shared between,STATE_CENTRE,Grants-in-Aid,2202 02 113 UC 30900,3328314,2062453,2606987,2606987,149
+43,08,Samagra Shiksha Abhiyan,2202,GENERAL EDUCATION,02,Secondary Education,113,Samagra Shiksha Schemes Shared between,STATE_CENTRE,Grants-in-Aid,2202 02 113 UD 30900,0,717546,182009,310786,149
+43,08,Samagra Shiksha Abhiyan,2202,GENERAL EDUCATION,02,Secondary Education,113,Samagra Shiksha Schemes Shared between,STATE_CENTRE,Grants-in-Aid,2202 02 113 UE 30900,0,1374969,1737991,1737991,150
+43,08,Samagra Shiksha Abhiyan,2202,GENERAL EDUCATION,02,Secondary Education,113,Samagra Shiksha Schemes Shared between,STATE_CENTRE,Grants-in-Aid,2202 02 113 UF 30900,0,78853,298162,289842,150
+43,08,Samagra Shiksha Abhiyan,2202,GENERAL EDUCATION,02,Secondary Education,113,Samagra Shiksha Schemes Shared between,STATE_CENTRE,Grants-in-Aid,2202 02 113 UG 30900,0,52569,198775,193228,150
+43,08,Samagra Shiksha Abhiyan,2202,GENERAL EDUCATION,02,Secondary Education,113,Samagra Shiksha Schemes Shared between,STATE_CENTRE,Grants-in-Aid,2202 02 113 UH 30900,0,0,0,1,150
+43,08,Samagra Shiksha Abhiyan,2202,GENERAL EDUCATION,02,Secondary Education,113,Samagra Shiksha Schemes Shared between,STATE_CENTRE,Grants-in-Aid,2202 02 113 UI 30900,0,0,0,1,151
+43,08,Samagra Shiksha Abhiyan,2202,GENERAL EDUCATION,02,Secondary Education,793,Special Central Assistance for Scheduled Caste Component Plan Schemes Shared between,STATE_CENTRE,Grants-in-Aid,2202 02 793 UD 30900,449644,330071,83724,142962,151
+43,08,Samagra Shiksha Abhiyan,2202,GENERAL EDUCATION,02,Secondary Education,793,Special Central Assistance for Scheduled Caste Component Plan Schemes Shared between,STATE_CENTRE,Grants-in-Aid,2202 02 793 UE 30900,1020683,632486,799476,799476,151
+43,08,Samagra Shiksha Abhiyan,2202,GENERAL EDUCATION,02,Secondary Education,793,Special Central Assistance for Scheduled Caste Component Plan Schemes Shared between,STATE_CENTRE,Grants-in-Aid,2202 02 793 UH 30900,0,220048,55816,95307,152
+43,08,Samagra Shiksha Abhiyan,2202,GENERAL EDUCATION,02,Secondary Education,793,Special Central Assistance for Scheduled Caste Component Plan Schemes Shared between,STATE_CENTRE,Grants-in-Aid,2202 02 793 UI 30900,0,421657,532984,532984,152
+43,08,Samagra Shiksha Abhiyan,2202,GENERAL EDUCATION,02,Secondary Education,793,Special Central Assistance for Scheduled Caste Component Plan Schemes Shared between,STATE_CENTRE,Grants-in-Aid,2202 02 793 UJ 30900,0,24182,91436,88885,152
+43,08,Samagra Shiksha Abhiyan,2202,GENERAL EDUCATION,02,Secondary Education,793,Special Central Assistance for Scheduled Caste Component Plan Schemes Shared between,STATE_CENTRE,Grants-in-Aid,2202 02 793 UK 30900,0,16122,60958,59257,152
+43,08,Samagra Shiksha Abhiyan,2202,GENERAL EDUCATION,02,Secondary Education,793,Special Central Assistance for Scheduled Caste Component Plan Schemes Shared between,STATE_CENTRE,Grants-in-Aid,2202 02 793 UL 30900,0,0,0,1,153
+43,08,Samagra Shiksha Abhiyan,2202,GENERAL EDUCATION,02,Secondary Education,793,Special Central Assistance for Scheduled Caste Component Plan Schemes Shared between,STATE_CENTRE,Grants-in-Aid,2202 02 793 UM 30900,0,0,0,1,153
+43,08,Samagra Shiksha Abhiyan,2202,GENERAL EDUCATION,02,Secondary Education,794,Special Central Assistance for Tribal Sub-Plan Schemes Shared between,STATE_CENTRE,Grants-in-Aid,2202 02 794 UD 30900,39099,28702,7280,12431,153
+43,08,Samagra Shiksha Abhiyan,2202,GENERAL EDUCATION,02,Secondary Education,794,Special Central Assistance for Tribal Sub-Plan Schemes Shared between,STATE_CENTRE,Grants-in-Aid,2202 02 794 UE 30900,88756,54999,69520,69520,154
+43,08,Samagra Shiksha Abhiyan,2202,GENERAL EDUCATION,02,Secondary Education,794,Special Central Assistance for Tribal Sub-Plan Schemes Shared between,STATE_CENTRE,Grants-in-Aid,2202 02 794 UH 30900,0,19134,4853,8288,154
+43,08,Samagra Shiksha Abhiyan,2202,GENERAL EDUCATION,02,Secondary Education,794,Special Central Assistance for Tribal Sub-Plan Schemes Shared between,STATE_CENTRE,Grants-in-Aid,2202 02 794 UI 30900,0,36666,46347,46347,154
+43,08,Samagra Shiksha Abhiyan,2202,GENERAL EDUCATION,02,Secondary Education,794,Special Central Assistance for Tribal Sub-Plan Schemes Shared between,STATE_CENTRE,Grants-in-Aid,2202 02 794 UJ 30900,0,2103,7951,7729,154
+43,08,Samagra Shiksha Abhiyan,2202,GENERAL EDUCATION,02,Secondary Education,794,Special Central Assistance for Tribal Sub-Plan Schemes Shared between,STATE_CENTRE,Grants-in-Aid,2202 02 794 UK 30900,0,1402,5300,5153,155
+43,08,Samagra Shiksha Abhiyan,2202,GENERAL EDUCATION,02,Secondary Education,794,Special Central Assistance for Tribal Sub-Plan Schemes Shared between,STATE_CENTRE,Grants-in-Aid,2202 02 794 UL 30900,0,0,0,1,155
+43,08,Samagra Shiksha Abhiyan,2202,GENERAL EDUCATION,02,Secondary Education,794,Special Central Assistance for Tribal Sub-Plan Schemes Shared between,STATE_CENTRE,Grants-in-Aid,2202 02 794 UM 30900,0,0,0,1,155
+43,09,Teachers Recruitment Board,2051,PUBLIC SERVICE COMMISSION,00,,103,Staff Selection Commission,STATE_EXPENDITURE,Salaries,2051 00 103 AC 30100,33314,34294,33991,35333,158
+43,09,Teachers Recruitment Board,2051,PUBLIC SERVICE COMMISSION,00,,103,Staff Selection Commission,STATE_EXPENDITURE,Wages,2051 00 103 AC 30200,0,1,1,1,158
+43,09,Teachers Recruitment Board,2051,PUBLIC SERVICE COMMISSION,00,,103,Staff Selection Commission,STATE_EXPENDITURE,Dearness Allowance,2051 00 103 AC 30300,4345,6942,6941,11871,158
+43,09,Teachers Recruitment Board,2051,PUBLIC SERVICE COMMISSION,00,,103,Staff Selection Commission,STATE_EXPENDITURE,Travel Expenses,2051 00 103 AC 30400,8,80,61,81,158
+43,09,Teachers Recruitment Board,2051,PUBLIC SERVICE COMMISSION,00,,103,Staff Selection Commission,STATE_EXPENDITURE,Office Expenses,2051 00 103 AC 30500,715,941,359,382,158
+43,09,Teachers Recruitment Board,2051,PUBLIC SERVICE COMMISSION,00,,103,Staff Selection Commission,STATE_EXPENDITURE,"Rent, Rates and Taxes",2051 00 103 AC 30600,3749,4914,2,2,158
+43,09,Teachers Recruitment Board,2051,PUBLIC SERVICE COMMISSION,00,,103,Staff Selection Commission,STATE_EXPENDITURE,Motor Vehicles,2051 00 103 AC 32100,9,18,18,18,158
+43,09,Teachers Recruitment Board,2051,PUBLIC SERVICE COMMISSION,00,,103,Staff Selection Commission,STATE_EXPENDITURE,Payments for,2051 00 103 AC 33300,89,96,96,96,159
+43,09,Teachers Recruitment Board,2051,PUBLIC SERVICE COMMISSION,00,,103,Staff Selection Commission,STATE_EXPENDITURE,"Petroleum, Oil and",2051 00 103 AC 34500,0,1,1,1,159
+43,09,Teachers Recruitment Board,2051,PUBLIC SERVICE COMMISSION,00,,103,Staff Selection Commission,STATE_EXPENDITURE,Festival Advances,2051 00 103 AC 34900,-13,0,0,0,159
+43,09,Teachers Recruitment Board,2051,PUBLIC SERVICE COMMISSION,00,,103,Staff Selection Commission,STATE_EXPENDITURE,Compensation Charged,2051 00 103 AC 35100,0,1,1,1,159
+43,09,Teachers Recruitment Board,2051,PUBLIC SERVICE COMMISSION,00,,103,Staff Selection Commission,STATE_EXPENDITURE,Prizes and Awards,2051 00 103 AC 35900,23,6,6,6,159
+43,09,Teachers Recruitment Board,2051,PUBLIC SERVICE COMMISSION,00,,103,Staff Selection Commission,STATE_EXPENDITURE,Computer and,2051 00 103 AC 37600,68,92,92,92,159
+43,10,Directorate of Matriculation Schools,2202,GENERAL EDUCATION,01,Elementary Education,800,Other Expenditure,STATE_EXPENDITURE,Grants-in-Aid,2202 01 800 BD 30900,0,0,0,750000,162
+43,10,Directorate of Matriculation Schools,2202,GENERAL EDUCATION,01,Elementary Education,800,Other Expenditure,STATE_EXPENDITURE,Grants-in-Aid,2202 01 800 KU 30900,4308271,4696345,4195200,2750000,162
+43,10,Directorate of Matriculation Schools,2202,GENERAL EDUCATION,02,Secondary Education,001,Direction and Administration,STATE_EXPENDITURE,Salaries,2202 02 001 AC 30100,16852,20396,18512,19311,162
+43,10,Directorate of Matriculation Schools,2202,GENERAL EDUCATION,02,Secondary Education,001,Direction and Administration,STATE_EXPENDITURE,Dearness Allowance,2202 02 001 AC 30300,2535,4112,3690,6354,163
+43,10,Directorate of Matriculation Schools,2202,GENERAL EDUCATION,02,Secondary Education,001,Direction and Administration,STATE_EXPENDITURE,Travel Expenses,2202 02 001 AC 30400,5,296,222,296,163
+43,10,Directorate of Matriculation Schools,2202,GENERAL EDUCATION,02,Secondary Education,001,Direction and Administration,STATE_EXPENDITURE,Office Expenses,2202 02 001 AC 30500,238,350,372,372,163
+43,10,Directorate of Matriculation Schools,2202,GENERAL EDUCATION,02,Secondary Education,001,Direction and Administration,STATE_EXPENDITURE,Motor Vehicles,2202 02 001 AC 32100,30,30,30,30,163
+43,10,Directorate of Matriculation Schools,2202,GENERAL EDUCATION,02,Secondary Education,001,Direction and Administration,STATE_EXPENDITURE,Payments for,2202 02 001 AC 33300,1902,689,794,794,163
+43,10,Directorate of Matriculation Schools,2202,GENERAL EDUCATION,02,Secondary Education,001,Direction and Administration,STATE_EXPENDITURE,"Petroleum, Oil and",2202 02 001 AC 34500,176,166,299,308,163
+43,10,Directorate of Matriculation Schools,2202,GENERAL EDUCATION,02,Secondary Education,001,Direction and Administration,STATE_EXPENDITURE,Festival Advances,2202 02 001 AC 34900,-55,0,0,0,163
+43,10,Directorate of Matriculation Schools,2202,GENERAL EDUCATION,02,Secondary Education,001,Direction and Administration,STATE_EXPENDITURE,Compensation Charged,2202 02 001 AC 35100,0,1,1,1,163
+43,10,Directorate of Matriculation Schools,2202,GENERAL EDUCATION,02,Secondary Education,001,Direction and Administration,STATE_EXPENDITURE,Computer and,2202 02 001 AC 37600,150,150,150,150,164
+43,10,Directorate of Matriculation Schools,2202,GENERAL EDUCATION,02,Secondary Education,109,Government Secondary Schools,STATE_EXPENDITURE,Salaries,2202 02 109 BD 30100,1679,1595,1857,1998,164
+43,10,Directorate of Matriculation Schools,2202,GENERAL EDUCATION,02,Secondary Education,109,Government Secondary Schools,STATE_EXPENDITURE,Dearness Allowance,2202 02 109 BD 30300,332,273,273,522,164
+43,10,Directorate of Matriculation Schools,2202,GENERAL EDUCATION,02,Secondary Education,109,Government Secondary Schools,STATE_EXPENDITURE,Office Expenses,2202 02 109 BD 30500,107,300,278,278,164
+43,10,Directorate of Matriculation Schools,2202,GENERAL EDUCATION,02,Secondary Education,109,Government Secondary Schools,STATE_EXPENDITURE,Sumptuary Allowances,2202 02 109 BD 31400,0,324,324,398,164
+43,10,Directorate of Matriculation Schools,2202,GENERAL EDUCATION,02,Secondary Education,109,Government Secondary Schools,STATE_EXPENDITURE,Payments for,2202 02 109 BD 33300,3808,4634,4776,4776,164
+43,10,Directorate of Matriculation Schools,2202,GENERAL EDUCATION,02,Secondary Education,109,Government Secondary Schools,STATE_EXPENDITURE,"Petroleum, Oil and",2202 02 109 BD 34500,219,108,240,247,164

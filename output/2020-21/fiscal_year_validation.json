@@ -1,0 +1,281 @@
+[
+  {
+    "major_head": "2051",
+    "major_head_name": "PUBLIC SERVICE COMMISSION",
+    "printed_total": 48448,
+    "calculated_total": 48448,
+    "difference": 0,
+    "status": "PASS",
+    "kind": "estimate"
+  },
+  {
+    "major_head": "2059",
+    "major_head_name": "PUBLIC WORKS",
+    "printed_total": 394410,
+    "calculated_total": 394410,
+    "difference": 0,
+    "status": "PASS",
+    "kind": "estimate"
+  },
+  {
+    "major_head": "2202",
+    "major_head_name": "GENERAL EDUCATION",
+    "printed_total": 335847264,
+    "calculated_total": 335847264,
+    "difference": 0,
+    "status": "PASS",
+    "kind": "estimate"
+  },
+  {
+    "major_head": "2204",
+    "major_head_name": "SPORTS AND YOUTH SERVICES",
+    "printed_total": 23147,
+    "calculated_total": 23147,
+    "difference": 0,
+    "status": "PASS",
+    "kind": "estimate"
+  },
+  {
+    "major_head": "2205",
+    "major_head_name": "ART AND CULTURE",
+    "printed_total": 1419869,
+    "calculated_total": 1419869,
+    "difference": 0,
+    "status": "PASS",
+    "kind": "estimate"
+  },
+  {
+    "major_head": "2225",
+    "major_head_name": "WELFARE OF SCHEDULED CASTE, SCHEDULED TRIBES, OTHER BACKWARD CLASSES AND MINORITIES",
+    "printed_total": 1708474,
+    "calculated_total": 1708474,
+    "difference": 0,
+    "status": "PASS",
+    "kind": "estimate"
+  },
+  {
+    "major_head": "2235",
+    "major_head_name": "SOCIAL SECURITY AND WELFARE",
+    "printed_total": 9000,
+    "calculated_total": 9000,
+    "difference": 0,
+    "status": "PASS",
+    "kind": "estimate"
+  },
+  {
+    "major_head": "2251",
+    "major_head_name": "SECRETARIAT - SOCIAL SERVICES",
+    "printed_total": 108031,
+    "calculated_total": 108031,
+    "difference": 0,
+    "status": "PASS",
+    "kind": "estimate"
+  },
+  {
+    "major_head": "4202",
+    "major_head_name": "CAPITAL OUTLAY ON EDUCATION, SPORTS, ART AND CULTURE",
+    "printed_total": 2246800,
+    "calculated_total": 2246800,
+    "difference": 0,
+    "status": "PASS",
+    "kind": "estimate"
+  },
+  {
+    "major_head": "7610",
+    "major_head_name": "LOANS TO GOVERNMENT SERVANTS ETC.",
+    "printed_total": 2950,
+    "calculated_total": 2950,
+    "difference": 0,
+    "status": "PASS",
+    "kind": "estimate"
+  },
+  {
+    "major_head": "7615",
+    "major_head_name": "MISCELLANEOUS LOANS",
+    "printed_total": 0,
+    "calculated_total": 0,
+    "difference": 0,
+    "status": "PASS",
+    "kind": "estimate"
+  },
+  {
+    "major_head": "2051",
+    "major_head_name": "PUBLIC SERVICE COMMISSION",
+    "printed_total": 45782,
+    "calculated_total": 45782,
+    "difference": 0,
+    "status": "PASS",
+    "kind": "revised"
+  },
+  {
+    "major_head": "2059",
+    "major_head_name": "PUBLIC WORKS",
+    "printed_total": 394200,
+    "calculated_total": 394200,
+    "difference": 0,
+    "status": "PASS",
+    "kind": "revised"
+  },
+  {
+    "major_head": "2202",
+    "major_head_name": "GENERAL EDUCATION",
+    "printed_total": 313250210,
+    "calculated_total": 313250210,
+    "difference": 0,
+    "status": "PASS",
+    "kind": "revised"
+  },
+  {
+    "major_head": "2204",
+    "major_head_name": "SPORTS AND YOUTH SERVICES",
+    "printed_total": 18396,
+    "calculated_total": 18396,
+    "difference": 0,
+    "status": "PASS",
+    "kind": "revised"
+  },
+  {
+    "major_head": "2205",
+    "major_head_name": "ART AND CULTURE",
+    "printed_total": 1359944,
+    "calculated_total": 1359944,
+    "difference": 0,
+    "status": "PASS",
+    "kind": "revised"
+  },
+  {
+    "major_head": "2225",
+    "major_head_name": "WELFARE OF SCHEDULED CASTE, SCHEDULED TRIBES, OTHER BACKWARD CLASSES AND MINORITIES",
+    "printed_total": 1708263,
+    "calculated_total": 1708263,
+    "difference": 0,
+    "status": "PASS",
+    "kind": "revised"
+  },
+  {
+    "major_head": "2235",
+    "major_head_name": "SOCIAL SECURITY AND WELFARE",
+    "printed_total": 26050,
+    "calculated_total": 26050,
+    "difference": 0,
+    "status": "PASS",
+    "kind": "revised"
+  },
+  {
+    "major_head": "2251",
+    "major_head_name": "SECRETARIAT - SOCIAL SERVICES",
+    "printed_total": 90682,
+    "calculated_total": 90682,
+    "difference": 0,
+    "status": "PASS",
+    "kind": "revised"
+  },
+  {
+    "major_head": "4202",
+    "major_head_name": "CAPITAL OUTLAY ON EDUCATION, SPORTS, ART AND CULTURE",
+    "printed_total": 2088219,
+    "calculated_total": 2088219,
+    "difference": 0,
+    "status": "PASS",
+    "kind": "revised"
+  },
+  {
+    "major_head": "7610",
+    "major_head_name": "LOANS TO GOVERNMENT SERVANTS ETC.",
+    "printed_total": 2950,
+    "calculated_total": 2950,
+    "difference": 0,
+    "status": "PASS",
+    "kind": "revised"
+  },
+  {
+    "major_head": "2051",
+    "major_head_name": "PUBLIC SERVICE COMMISSION",
+    "printed_total": 42307,
+    "calculated_total": 42307,
+    "difference": 0,
+    "status": "PASS",
+    "kind": "accounts"
+  },
+  {
+    "major_head": "2059",
+    "major_head_name": "PUBLIC WORKS",
+    "printed_total": 986874,
+    "calculated_total": 986874,
+    "difference": 0,
+    "status": "PASS",
+    "kind": "accounts"
+  },
+  {
+    "major_head": "2202",
+    "major_head_name": "GENERAL EDUCATION",
+    "printed_total": 295573199,
+    "calculated_total": 295573199,
+    "difference": 0,
+    "status": "PASS",
+    "kind": "accounts"
+  },
+  {
+    "major_head": "2204",
+    "major_head_name": "SPORTS AND YOUTH SERVICES",
+    "printed_total": 17057,
+    "calculated_total": 17057,
+    "difference": 0,
+    "status": "PASS",
+    "kind": "accounts"
+  },
+  {
+    "major_head": "2205",
+    "major_head_name": "ART AND CULTURE",
+    "printed_total": 1293560,
+    "calculated_total": 1293560,
+    "difference": 0,
+    "status": "PASS",
+    "kind": "accounts"
+  },
+  {
+    "major_head": "2225",
+    "major_head_name": "WELFARE OF SCHEDULED CASTE, SCHEDULED TRIBES, OTHER BACKWARD CLASSES AND MINORITIES",
+    "printed_total": 1704344,
+    "calculated_total": 1704344,
+    "difference": 0,
+    "status": "PASS",
+    "kind": "accounts"
+  },
+  {
+    "major_head": "2235",
+    "major_head_name": "SOCIAL SECURITY AND WELFARE",
+    "printed_total": 17575,
+    "calculated_total": 17575,
+    "difference": 0,
+    "status": "PASS",
+    "kind": "accounts"
+  },
+  {
+    "major_head": "2251",
+    "major_head_name": "SECRETARIAT - SOCIAL SERVICES",
+    "printed_total": 87178,
+    "calculated_total": 87178,
+    "difference": 0,
+    "status": "PASS",
+    "kind": "accounts"
+  },
+  {
+    "major_head": "4202",
+    "major_head_name": "CAPITAL OUTLAY ON EDUCATION, SPORTS, ART AND CULTURE",
+    "printed_total": 1895115,
+    "calculated_total": 1895115,
+    "difference": 0,
+    "status": "PASS",
+    "kind": "accounts"
+  },
+  {
+    "major_head": "7610",
+    "major_head_name": "LOANS TO GOVERNMENT SERVANTS ETC.",
+    "printed_total": 0,
+    "calculated_total": 0,
+    "difference": 0,
+    "status": "PASS",
+    "kind": "accounts"
+  }
+]

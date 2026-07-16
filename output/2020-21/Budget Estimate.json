@@ -1,0 +1,670 @@
+{
+  "Demand": {
+    "43": {
+      "2251": {
+        "00": {
+          "090": {
+            "STATE_EXPENDITURE": {
+              "SALARIES": 85181,
+              "DEARNESS_ALLOWANCE": 18541,
+              "TRAVEL_EXPENSES": 120,
+              "OFFICE_EXPENSES": 585,
+              "GRANTS-IN-AID": 1,
+              "MOTOR_VEHICLES": 4,
+              "PAYMENTS_FOR": 3002,
+              "PETROLEUM,_OIL_AND": 230,
+              "FESTIVAL_ADVANCES": 0,
+              "PRIZES_AND_AWARDS": 6,
+              "COMPUTER_AND_ACCESSORIES": 361
+            }
+          }
+        }
+      },
+      "7610": {
+        "00": {
+          "201": {
+            "STATE_EXPENDITURE": {
+              "LOAN_-_OUTGO": 2950
+            }
+          }
+        }
+      },
+      "2202": {
+        "01": {
+          "001": {
+            "STATE_EXPENDITURE": {
+              "SALARIES": 68309,
+              "DEARNESS_ALLOWANCE": 15004,
+              "TRAVEL_EXPENSES": 1224,
+              "OFFICE_EXPENSES": 1295,
+              "MOTOR_VEHICLES": 41,
+              "INTEREST": 1,
+              "PAYMENTS_FOR": 2250,
+              "PETROLEUM,_OIL_AND": 446,
+              "FESTIVAL_ADVANCES": 0,
+              "PRIZES_AND_AWARDS": 20,
+              "COMPUTER_AND_ACCESSORIES": 325
+            },
+            "STATE_CENTRE": {
+              "MAINTENANCE": 1
+            }
+          },
+          "101": {
+            "STATE_EXPENDITURE": {
+              "SALARIES": 82115166,
+              "WAGES": 929,
+              "DEARNESS_ALLOWANCE": 18932079,
+              "TRAVEL_EXPENSES": 436,
+              "OFFICE_EXPENSES": 2390,
+              "FESTIVAL_ADVANCES": 0,
+              "PRIZES_AND_AWARDS": 470,
+              "LANDS_CHARGED": 1,
+              "PAYMENTS_FOR": 54360,
+              "COMPENSATION_CHARGED": 1,
+              "VOTED": 1,
+              "COMPUTER_AND_ACCESSORIES": 1,
+              "GRANTS-IN-AID": 0
+            },
+            "STATE_CENTRE": {
+              "GRANTS-IN-AID": 0
+            }
+          },
+          "102": {
+            "STATE_EXPENDITURE": {
+              "GRANTS-IN-AID": 100001,
+              "FESTIVAL_ADVANCES": 0,
+              "PRIZES_AND_AWARDS": 100,
+              "SALARY_GRANTS": 32914559,
+              "SALARIES": 56085,
+              "DEARNESS_ALLOWANCE": 12918
+            }
+          },
+          "103": {
+            "STATE_EXPENDITURE": {
+              "GRANTS-IN-AID": 65373
+            }
+          },
+          "104": {
+            "STATE_EXPENDITURE": {
+              "SALARIES": 1946938,
+              "WAGES": 1071,
+              "DEARNESS_ALLOWANCE": 450016,
+              "TRAVEL_EXPENSES": 25940,
+              "OFFICE_EXPENSES": 12983,
+              "RENT,_RATES_AND_TAXES": 4900,
+              "MOTOR_VEHICLES": 1,
+              "PAYMENTS_FOR": 0,
+              "PETROLEUM,_OIL_AND": 0,
+              "FESTIVAL_ADVANCES": 0,
+              "COMPENSATION_CHARGED": 1,
+              "PRIZES_AND_AWARDS": 280,
+              "COMPUTER_AND_ACCESSORIES": 1551
+            }
+          },
+          "108": {
+            "STATE_EXPENDITURE": {
+              "COST_OF_BOOKS/NOTE": 802000
+            }
+          },
+          "789": {
+            "STATE_EXPENDITURE": {
+              "COMPUTER_AND_ACCESSORIES": 2,
+              "MATERIALS_AND_SUPPLIES": 108584,
+              "COST_OF_BOOKS/NOTE": 2408
+            }
+          },
+          "796": {
+            "STATE_EXPENDITURE": {
+              "COST_OF_BOOKS/NOTE": 10154,
+              "CLOTHING,_TENTAGE_AND": 204650,
+              "COMPUTER_AND_ACCESSORIES": 2,
+              "MATERIALS_AND_SUPPLIES": 8832
+            }
+          },
+          "800": {
+            "STATE_EXPENDITURE": {
+              "GRANTS-IN-AID": 3071410,
+              "PRIZES_AND_AWARDS": 1630,
+              "OFFICE_EXPENSES": 100000,
+              "TRANSPORT_CHARGES": 50001,
+              "ADVERTISING_AND": 3000,
+              "SERVICE_OR_COMMITMENT": 50000,
+              "CLOTHING,_TENTAGE_AND": 3028820,
+              "MATERIALS_AND_SUPPLIES": 693602,
+              "PAYMENTS_FOR": 2,
+              "COST_OF_BOOKS/NOTE": 328011,
+              "COMPUTER_AND_ACCESSORIES": 1
+            }
+          },
+          "911": {
+            "STATE_EXPENDITURE": {
+              "DEDUCT-RECOVERIES": 0
+            }
+          },
+          "113": {
+            "STATE_CENTRE": {
+              "GRANTS-IN-AID": 17513000
+            }
+          },
+          "793": {
+            "STATE_CENTRE": {
+              "GRANTS-IN-AID": 5805217
+            }
+          },
+          "794": {
+            "STATE_CENTRE": {
+              "GRANTS-IN-AID": 425003
+            }
+          },
+          "902": {
+            "STATE_EXPENDITURE": {
+              "INTER-ACCOUNT_TRANSFERS": 0
+            }
+          }
+        },
+        "02": {
+          "911": {
+            "STATE_EXPENDITURE": {
+              "DEDUCT-RECOVERIES": 0
+            }
+          },
+          "001": {
+            "STATE_EXPENDITURE": {
+              "SALARIES": 192051,
+              "WAGES": 91,
+              "DEARNESS_ALLOWANCE": 41151,
+              "TRAVEL_EXPENSES": 14836,
+              "OFFICE_EXPENSES": 41622,
+              "RENT,_RATES_AND_TAXES": 270,
+              "ADVERTISING_AND": 480,
+              "MACHINERY_AND_EQUIPMENTS": 201,
+              "MOTOR_VEHICLES": 52,
+              "INTEREST": 1,
+              "PAYMENTS_FOR": 4379,
+              "PETROLEUM,_OIL_AND": 1038,
+              "CLOTHING,_TENTAGE_AND": 1,
+              "FESTIVAL_ADVANCES": 0,
+              "COMPENSATION_CHARGED": 2,
+              "PRIZES_AND_AWARDS": 10,
+              "LANDS_CHARGED": 2,
+              "COST_OF_BOOKS/NOTE": 1,
+              "TRAINING": 16,
+              "COMPUTER_AND_ACCESSORIES": 6251
+            }
+          },
+          "004": {
+            "STATE_EXPENDITURE": {
+              "TRAINING": 11644,
+              "SALARIES": 33166,
+              "WAGES": 1,
+              "DEARNESS_ALLOWANCE": 7310,
+              "TRAVEL_EXPENSES": 417,
+              "OFFICE_EXPENSES": 2270,
+              "PUBLICATIONS": 10,
+              "ADVERTISING_AND": 700,
+              "MOTOR_VEHICLES": 2,
+              "PAYMENTS_FOR": 51,
+              "OTHER_CHARGES": 0,
+              "PETROLEUM,_OIL_AND": 371,
+              "CLOTHING,_TENTAGE_AND": 10,
+              "FESTIVAL_ADVANCES": 0,
+              "COMPENSATION_CHARGED": 0,
+              "PRIZES_AND_AWARDS": 150,
+              "LANDS_CHARGED": 0,
+              "PRINTING_CHARGES": 1075,
+              "COMPUTER_AND_ACCESSORIES": 61,
+              "RENT,_RATES_AND_TAXES": 1,
+              "MACHINERY_AND_EQUIPMENTS": 0,
+              "MATERIALS_AND_SUPPLIES": 0,
+              "HOSPITALITY_/": 0
+            }
+          },
+          "101": {
+            "STATE_EXPENDITURE": {
+              "SALARIES": 1598302,
+              "WAGES": 125,
+              "DEARNESS_ALLOWANCE": 351807,
+              "TRAVEL_EXPENSES": 23630,
+              "OFFICE_EXPENSES": 18942,
+              "RENT,_RATES_AND_TAXES": 3654,
+              "MOTOR_VEHICLES": 274,
+              "PAYMENTS_FOR": 593,
+              "PETROLEUM,_OIL_AND": 13585,
+              "FESTIVAL_ADVANCES": 0,
+              "PRIZES_AND_AWARDS": 80,
+              "TRAINING": 1,
+              "COMPUTER_AND_ACCESSORIES": 126,
+              "MATERIALS_AND_SUPPLIES": 1
+            }
+          },
+          "106": {
+            "STATE_EXPENDITURE": {
+              "COST_OF_BOOKS/NOTE": 665000,
+              "TRANSPORT_CHARGES": 0
+            }
+          },
+          "107": {
+            "STATE_EXPENDITURE": {
+              "SCHOLARSHIPS_AND": 28020
+            },
+            "STATE_CENTRE": {
+              "SCHOLARSHIPS_AND": 1
+            }
+          },
+          "109": {
+            "STATE_EXPENDITURE": {
+              "SALARIES": 88444600,
+              "WAGES": 2368,
+              "DEARNESS_ALLOWANCE": 20240355,
+              "TRAVEL_EXPENSES": 22524,
+              "OFFICE_EXPENSES": 94451,
+              "RENT,_RATES_AND_TAXES": 271,
+              "PAYMENTS_FOR": 10645,
+              "SERVICE_OR_COMMITMENT": 1,
+              "FESTIVAL_ADVANCES": 0,
+              "COMPENSATION_CHARGED": 1,
+              "PRIZES_AND_AWARDS": 1195,
+              "COMPENSATION": 177785,
+              "TRAINING": 2,
+              "COST_OF_BOOKS/NOTE": 1,
+              "MATERIALS_AND_SUPPLIES": 2,
+              "GRANTS-IN-AID": 2132395,
+              "COMPUTER_AND_ACCESSORIES": 1,
+              "MINOR_WORKS": 176000,
+              "SUMPTUARY_ALLOWANCES": 324,
+              "PETROLEUM,_OIL_AND": 0
+            },
+            "STATE_CENTRE": {
+              "COMPUTER_AND_ACCESSORIES": 2,
+              "PAYMENTS_FOR": 2,
+              "SALARIES": 4514,
+              "DEARNESS_ALLOWANCE": 1016,
+              "TRAVEL_EXPENSES": 204,
+              "OFFICE_EXPENSES": 31,
+              "MOTOR_VEHICLES": 1,
+              "PETROLEUM,_OIL_AND": 96,
+              "FESTIVAL_ADVANCES": 0,
+              "OTHER_CHARGES": 1,
+              "GRANTS-IN-AID": 0
+            }
+          },
+          "110": {
+            "STATE_EXPENDITURE": {
+              "WAGES": 7435,
+              "PAYMENTS_FOR": 2,
+              "SERVICE_OR_COMMITMENT": 1,
+              "FESTIVAL_ADVANCES": 0,
+              "PRIZES_AND_AWARDS": 300,
+              "SALARY_GRANTS": 38531051,
+              "GRANTS-IN-AID": 139869
+            }
+          },
+          "789": {
+            "STATE_EXPENDITURE": {
+              "GRANTS-IN-AID": 783969,
+              "MATERIALS_AND_SUPPLIES": 115115,
+              "COST_OF_BOOKS/NOTE": 183011
+            }
+          },
+          "793": {
+            "STATE_CENTRE": {
+              "PAYMENTS_FOR": 2,
+              "COMPUTER_AND_ACCESSORIES": 1,
+              "GRANTS-IN-AID": 1904784
+            }
+          },
+          "794": {
+            "STATE_CENTRE": {
+              "PAYMENTS_FOR": 2,
+              "COMPUTER_AND_ACCESSORIES": 1,
+              "GRANTS-IN-AID": 165633
+            }
+          },
+          "796": {
+            "STATE_EXPENDITURE": {
+              "GRANTS-IN-AID": 219511,
+              "MATERIALS_AND_SUPPLIES": 14053,
+              "COST_OF_BOOKS/NOTE": 6379
+            }
+          },
+          "800": {
+            "STATE_EXPENDITURE": {
+              "GRANTS-IN-AID": 195755,
+              "CONTRIBUTIONS": 1,
+              "TRAVEL_EXPENSES": 315,
+              "OFFICE_EXPENSES": 551,
+              "PRIZES_AND_AWARDS": 7392,
+              "SALARIES": 715,
+              "DEARNESS_ALLOWANCE": 146,
+              "PAYMENTS_FOR": 7652,
+              "RENT,_RATES_AND_TAXES": 1,
+              "TRANSPORT_CHARGES": 50000,
+              "MATERIALS_AND_SUPPLIES": 682462,
+              "ADVERTISING_AND": 1,
+              "COST_OF_BOOKS/NOTE": 448481
+            },
+            "STATE_CENTRE": {
+              "SALARIES": 29218,
+              "DEARNESS_ALLOWANCE": 6560,
+              "FESTIVAL_ADVANCES": 0,
+              "GRANTS-IN-AID": 3,
+              "OTHER_CHARGES": 1
+            }
+          },
+          "108": {
+            "STATE_EXPENDITURE": {
+              "SALARIES": 296224,
+              "DEARNESS_ALLOWANCE": 65719,
+              "TRAVEL_EXPENSES": 15142,
+              "OFFICE_EXPENSES": 67521,
+              "RENT,_RATES_AND_TAXES": 639,
+              "ADVERTISING_AND": 255,
+              "MAJOR_WORKS": 1,
+              "MACHINERY_AND_EQUIPMENTS": 1,
+              "MOTOR_VEHICLES": 51,
+              "PAYMENTS_FOR": 770398,
+              "PETROLEUM,_OIL_AND": 1058,
+              "FESTIVAL_ADVANCES": 0,
+              "COMPENSATION_CHARGED": 1,
+              "VOTED": 1,
+              "PRIZES_AND_AWARDS": 20,
+              "LANDS_CHARGED": 1,
+              "PRINTING_CHARGES": 156208,
+              "TRANSPORT_CHARGES": 73772,
+              "COMPUTER_AND_ACCESSORIES": 14205,
+              "DEDUCT-RECOVERIES": -100
+            }
+          },
+          "105": {
+            "STATE_EXPENDITURE": {
+              "SALARIES": 30277,
+              "WAGES": 2,
+              "DEARNESS_ALLOWANCE": 6816,
+              "TRAVEL_EXPENSES": 487,
+              "OFFICE_EXPENSES": 745,
+              "RENT,_RATES_AND_TAXES": 0,
+              "FESTIVAL_ADVANCES": 0,
+              "COMPUTER_AND_ACCESSORIES": 18,
+              "SALARY_GRANTS": 4229,
+              "GRANTS-IN-AID": 36000
+            },
+            "STATE_CENTRE": {
+              "SALARIES": 659396,
+              "WAGES": 550,
+              "DEARNESS_ALLOWANCE": 152735,
+              "TRAVEL_EXPENSES": 3030,
+              "OFFICE_EXPENSES": 2219,
+              "RENT,_RATES_AND_TAXES": 40,
+              "PUBLICATIONS": 0,
+              "MACHINERY_AND_EQUIPMENTS": 2400,
+              "FESTIVAL_ADVANCES": 0,
+              "PRIZES_AND_AWARDS": 60,
+              "TRAINING": 185418,
+              "COMPUTER_AND_ACCESSORIES": 78
+            }
+          },
+          "902": {
+            "STATE_EXPENDITURE": {
+              "INTER-ACCOUNT_TRANSFERS": -6810
+            }
+          },
+          "113": {
+            "STATE_CENTRE": {
+              "GRANTS-IN-AID": 6211250
+            }
+          }
+        },
+        "05": {
+          "102": {
+            "UNKNOWN": {
+              "GRANTS-IN-AID": 1
+            }
+          },
+          "103": {
+            "STATE_EXPENDITURE": {
+              "WAGES": 50,
+              "FESTIVAL_ADVANCES": 0,
+              "PRIZES_AND_AWARDS": 2,
+              "SALARY_GRANTS": 69993
+            },
+            "STATE_CENTRE": {
+              "GRANTS-IN-AID": 2,
+              "SCHOLARSHIPS_AND": 249
+            }
+          },
+          "200": {
+            "STATE_EXPENDITURE": {
+              "WAGES": 100,
+              "PAYMENTS_FOR": 1,
+              "FESTIVAL_ADVANCES": 0,
+              "PRIZES_AND_AWARDS": 2,
+              "SALARY_GRANTS": 108211
+            }
+          }
+        },
+        "04": {
+          "001": {
+            "STATE_EXPENDITURE": {
+              "SALARIES": 14977,
+              "WAGES": 22,
+              "DEARNESS_ALLOWANCE": 3283,
+              "TRAVEL_EXPENSES": 105,
+              "OFFICE_EXPENSES": 705,
+              "RENT,_RATES_AND_TAXES": 443,
+              "GRANTS-IN-AID": 0,
+              "MOTOR_VEHICLES": 2,
+              "PAYMENTS_FOR": 870,
+              "PETROLEUM,_OIL_AND": 230,
+              "FESTIVAL_ADVANCES": 0,
+              "COMPENSATION_CHARGED": 1,
+              "LANDS_CHARGED": 1,
+              "COMPUTER_AND_ACCESSORIES": 20
+            }
+          },
+          "200": {
+            "STATE_EXPENDITURE": {
+              "GRANTS-IN-AID": 31145
+            },
+            "STATE_CENTRE": {
+              "GRANTS-IN-AID": 0
+            }
+          },
+          "793": {
+            "STATE_CENTRE": {
+              "GRANTS-IN-AID": 0
+            }
+          },
+          "794": {
+            "STATE_CENTRE": {
+              "GRANTS-IN-AID": 0
+            }
+          }
+        }
+      },
+      "2225": {
+        "01": {
+          "789": {
+            "STATE_EXPENDITURE": {
+              "COST_OF_BOOKS/NOTE": 607089,
+              "CLOTHING,_TENTAGE_AND": 859530,
+              "MATERIALS_AND_SUPPLIES": 220568
+            }
+          }
+        },
+        "02": {
+          "796": {
+            "STATE_EXPENDITURE": {
+              "COST_OF_BOOKS/NOTE": 4538,
+              "MATERIALS_AND_SUPPLIES": 9714
+            }
+          }
+        },
+        "03": {
+          "277": {
+            "STATE_EXPENDITURE": {
+              "SALARIES": 5617,
+              "DEARNESS_ALLOWANCE": 1231,
+              "TRAVEL_EXPENSES": 0,
+              "OFFICE_EXPENSES": 7,
+              "FESTIVAL_ADVANCES": 0,
+              "FEEDING/DIETARY_CHARGES": 180
+            }
+          }
+        }
+      },
+      "2235": {
+        "60": {
+          "200": {
+            "STATE_EXPENDITURE": {
+              "CONTRIBUTIONS": 9000
+            }
+          }
+        }
+      },
+      "4202": {
+        "01": {
+          "201": {
+            "STATE_EXPENDITURE": {
+              "MAJOR_WORKS": 1
+            }
+          },
+          "202": {
+            "STATE_EXPENDITURE": {
+              "MAJOR_WORKS": 2160001
+            },
+            "STATE_CENTRE": {
+              "MAJOR_WORKS": 53001
+            }
+          },
+          "789": {
+            "STATE_EXPENDITURE": {
+              "MAJOR_WORKS": 28231
+            }
+          },
+          "796": {
+            "STATE_EXPENDITURE": {
+              "MAJOR_WORKS": 5565
+            }
+          }
+        },
+        "04": {
+          "105": {
+            "STATE_EXPENDITURE": {
+              "MAJOR_WORKS": 1
+            }
+          }
+        }
+      },
+      "2059": {
+        "01": {
+          "053": {
+            "STATE_EXPENDITURE": {
+              "MAINTENANCE": 394410
+            }
+          }
+        }
+      },
+      "2204": {
+        "00": {
+          "101": {
+            "STATE_EXPENDITURE": {
+              "SALARIES": 13144,
+              "WAGES": 13,
+              "DEARNESS_ALLOWANCE": 2824,
+              "TRAVEL_EXPENSES": 206,
+              "OFFICE_EXPENSES": 291,
+              "RENT,_RATES_AND_TAXES": 107,
+              "MOTOR_VEHICLES": 1,
+              "PETROLEUM,_OIL_AND": 1,
+              "FESTIVAL_ADVANCES": 0,
+              "PRIZES_AND_AWARDS": 4
+            }
+          },
+          "102": {
+            "STATE_EXPENDITURE": {
+              "GRANTS-IN-AID": 700
+            },
+            "STATE_CENTRE": {
+              "SALARIES": 4497,
+              "DEARNESS_ALLOWANCE": 991,
+              "TRAVEL_EXPENSES": 250,
+              "OFFICE_EXPENSES": 17,
+              "MOTOR_VEHICLES": 1,
+              "SERVICE_OR_COMMITMENT": 1,
+              "PETROLEUM,_OIL_AND": 97,
+              "FESTIVAL_ADVANCES": 0
+            }
+          },
+          "793": {
+            "STATE_CENTRE": {
+              "SERVICE_OR_COMMITMENT": 1
+            }
+          },
+          "794": {
+            "STATE_CENTRE": {
+              "SERVICE_OR_COMMITMENT": 1
+            }
+          }
+        }
+      },
+      "7615": {
+        "00": {
+          "200": {
+            "STATE_EXPENDITURE": {
+              "LOAN_-_OUTGO": 0
+            }
+          }
+        }
+      },
+      "2205": {
+        "00": {
+          "105": {
+            "STATE_EXPENDITURE": {
+              "SALARIES": 1150530,
+              "DEARNESS_ALLOWANCE": 258139,
+              "TRAVEL_EXPENSES": 894,
+              "OFFICE_EXPENSES": 760,
+              "MAINTENANCE": 1,
+              "PAYMENTS_FOR": 50,
+              "FESTIVAL_ADVANCES": 0,
+              "COMPENSATION_CHARGED": 1,
+              "PRIZES_AND_AWARDS": 3,
+              "LANDS_CHARGED": 1,
+              "TRAINING": 2000,
+              "COMPUTER_AND_ACCESSORIES": 100,
+              "WAGES": 1,
+              "GRANTS-IN-AID": 9389,
+              "MACHINERY_AND_EQUIPMENTS": 0
+            }
+          },
+          "902": {
+            "STATE_EXPENDITURE": {
+              "INTER-ACCOUNT_TRANSFERS": -2000
+            }
+          }
+        }
+      },
+      "2051": {
+        "00": {
+          "103": {
+            "STATE_EXPENDITURE": {
+              "SALARIES": 34462,
+              "WAGES": 82,
+              "DEARNESS_ALLOWANCE": 7568,
+              "TRAVEL_EXPENSES": 80,
+              "OFFICE_EXPENSES": 1086,
+              "RENT,_RATES_AND_TAXES": 4907,
+              "MOTOR_VEHICLES": 18,
+              "PAYMENTS_FOR": 96,
+              "PETROLEUM,_OIL_AND": 50,
+              "FESTIVAL_ADVANCES": 0,
+              "COMPENSATION_CHARGED": 1,
+              "PRIZES_AND_AWARDS": 6,
+              "COMPUTER_AND_ACCESSORIES": 92
+            }
+          }
+        }
+      }
+    }
+  }
+}

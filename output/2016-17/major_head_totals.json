@@ -1,0 +1,98 @@
+[
+  {
+    "major_head": "2051",
+    "major_head_name": "PUBLIC SERVICE COMMISSION",
+    "accounts_amount": 28387,
+    "budget_estimate_py": 28152,
+    "revised_estimate_py": 30989,
+    "printed_total": 30989
+  },
+  {
+    "major_head": "2059",
+    "major_head_name": "PUBLIC WORKS",
+    "accounts_amount": 408095,
+    "budget_estimate_py": 373500,
+    "revised_estimate_py": 373500,
+    "printed_total": 373500
+  },
+  {
+    "major_head": "2202",
+    "major_head_name": "GENERAL EDUCATION",
+    "accounts_amount": 196486884,
+    "budget_estimate_py": 212823237,
+    "revised_estimate_py": 236311248,
+    "printed_total": 229211015
+  },
+  {
+    "major_head": "2204",
+    "major_head_name": "SPORTS AND YOUTH SERVICES",
+    "accounts_amount": 19755,
+    "budget_estimate_py": 69277,
+    "revised_estimate_py": 71550,
+    "printed_total": 71550
+  },
+  {
+    "major_head": "2205",
+    "major_head_name": "ART AND CULTURE",
+    "accounts_amount": 772008,
+    "budget_estimate_py": 791122,
+    "revised_estimate_py": 890633,
+    "printed_total": 925183
+  },
+  {
+    "major_head": "2225",
+    "major_head_name": "WELFARE OF SCHEDULED CASTES, SCHEDULED TRIBES AND OTHER BACKWARD CLASSES",
+    "accounts_amount": 1743278,
+    "budget_estimate_py": 1933767,
+    "revised_estimate_py": 1934284,
+    "printed_total": 1934284
+  },
+  {
+    "major_head": "2235",
+    "major_head_name": "SOCIAL SECURITY AND WELFARE",
+    "accounts_amount": 15790,
+    "budget_estimate_py": 24081,
+    "revised_estimate_py": 24081,
+    "printed_total": 24081
+  },
+  {
+    "major_head": "2251",
+    "major_head_name": "SECRETARIAT - SOCIAL SERVICES",
+    "accounts_amount": 63414,
+    "budget_estimate_py": 60445,
+    "revised_estimate_py": 65597,
+    "printed_total": 65597
+  },
+  {
+    "major_head": "4202",
+    "major_head_name": "CAPITAL OUTLAY ON EDUCATION, SPORTS, ART AND CULTURE",
+    "accounts_amount": 1028862,
+    "budget_estimate_py": 8529419,
+    "revised_estimate_py": 8499251,
+    "printed_total": 8499251
+  },
+  {
+    "major_head": "6202",
+    "major_head_name": "LOANS FOR EDUCATION, SPORTS, ART AND CULTURE",
+    "accounts_amount": 0,
+    "budget_estimate_py": 970500,
+    "revised_estimate_py": 0,
+    "printed_total": 0
+  },
+  {
+    "major_head": "7610",
+    "major_head_name": "LOANS TO GOVERNMENT SERVANTS ETC.",
+    "accounts_amount": 0,
+    "budget_estimate_py": 1490,
+    "revised_estimate_py": 491,
+    "printed_total": 1491
+  },
+  {
+    "major_head": "7615",
+    "major_head_name": "MISCELLANEOUS LOANS",
+    "accounts_amount": 0,
+    "budget_estimate_py": 49,
+    "revised_estimate_py": 49,
+    "printed_total": 49
+  }
+]

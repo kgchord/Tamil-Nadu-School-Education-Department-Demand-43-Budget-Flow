@@ -1,0 +1,82 @@
+[
+  {
+    "major_head": "2051",
+    "major_head_name": "PUBLIC SERVICE COMMISSION",
+    "accounts_amount": 38001,
+    "budget_estimate_py": 47884,
+    "revised_estimate_py": 41972,
+    "printed_total": 103047
+  },
+  {
+    "major_head": "2059",
+    "major_head_name": "PUBLIC WORKS",
+    "accounts_amount": 959698,
+    "budget_estimate_py": 1510000,
+    "revised_estimate_py": 923017,
+    "printed_total": 1670500
+  },
+  {
+    "major_head": "2202",
+    "major_head_name": "GENERAL EDUCATION",
+    "accounts_amount": 315627384,
+    "budget_estimate_py": 357876320,
+    "revised_estimate_py": 348575804,
+    "printed_total": 389958119
+  },
+  {
+    "major_head": "2204",
+    "major_head_name": "SPORTS AND YOUTH SERVICES",
+    "accounts_amount": 15808,
+    "budget_estimate_py": 26018,
+    "revised_estimate_py": 21506,
+    "printed_total": 22730
+  },
+  {
+    "major_head": "2205",
+    "major_head_name": "ART AND CULTURE",
+    "accounts_amount": 1500916,
+    "budget_estimate_py": 2079509,
+    "revised_estimate_py": 2317718,
+    "printed_total": 1957042
+  },
+  {
+    "major_head": "2225",
+    "major_head_name": "WELFARE OF SCHEDULED CASTE, SCHEDULED TRIBES, OTHER BACKWARD CLASSES AND MINORITIES",
+    "accounts_amount": 2548409,
+    "budget_estimate_py": 1825979,
+    "revised_estimate_py": 2351967,
+    "printed_total": 2222206
+  },
+  {
+    "major_head": "2235",
+    "major_head_name": "SOCIAL SECURITY AND WELFARE",
+    "accounts_amount": 8951,
+    "budget_estimate_py": 26600,
+    "revised_estimate_py": 20300,
+    "printed_total": 20300
+  },
+  {
+    "major_head": "2251",
+    "major_head_name": "SECRETARIAT - SOCIAL SERVICES",
+    "accounts_amount": 87361,
+    "budget_estimate_py": 112984,
+    "revised_estimate_py": 108264,
+    "printed_total": 116361
+  },
+  {
+    "major_head": "4202",
+    "major_head_name": "CAPITAL OUTLAY ON EDUCATION, SPORTS, ART AND CULTURE",
+    "accounts_amount": 1476260,
+    "budget_estimate_py": 5449642,
+    "revised_estimate_py": 4112024,
+    "printed_total": 5984126
+  },
+  {
+    "major_head": "7610",
+    "major_head_name": "LOANS TO GOVERNMENT SERVANTS ETC.",
+    "accounts_amount": 4800,
+    "budget_estimate_py": 4000,
+    "revised_estimate_py": 4000,
+    "printed_total": 4000
+  }
+]

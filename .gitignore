@@ -1,0 +1,14 @@
+# This repository publishes the structured budget dataset only — the
+# extraction code, tests, and their dependencies stay local and are not
+# tracked here.
+src/
+tests/
+requirements.txt
+
+# Per-run logs are noisy and not part of the dataset.
+output/*/logs/
+
+__pycache__/
+*.pyc
+.DS_Store
+.Rhistory

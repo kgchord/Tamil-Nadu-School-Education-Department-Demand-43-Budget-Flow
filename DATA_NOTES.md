@@ -8,7 +8,7 @@ them for you to discover by comparing figures that don't match.
 
 Structured extraction of Tamil Nadu's Demand No. 43 (School Education
 Department) "Detailed Demand for Grants" budget documents, one folder per
-financial year, 2015-16 through 2025-26. Each `output/<year>/` folder
+financial year, 2015-16 through 2026-27. Each `output/<year>/` folder
 contains the full accounting hierarchy (Department → Major Head → Sub Major
 Head → Minor Head → Scheme → Detailed Head) with four year-columns of
 rupee-in-thousands figures per line, plus a validation report against the
@@ -17,8 +17,10 @@ source document's own printed totals.
 ## 2. The four year-columns mean different things in RBE editions
 
 Most editions (2015-16, 2017-18, 2018-19, 2019-20, 2020-21, 2022-23,
-2023-24, 2024-25, 2025-26) are ordinary annual Budget Estimate documents.
-Their four columns are, in order:
+2023-24, 2024-25, 2025-26, 2026-27) are ordinary annual Budget Estimate
+documents, in the sense that matters here: their four columns follow the
+standard layout below, regardless of what the cover page calls the
+document. Their four columns are, in order:
 
 | Column | Meaning |
 |---|---|
@@ -44,6 +46,18 @@ Practically: for 2016-17 and 2021-22, don't read `revised_estimate_py` as
 dataset — it's this year's original estimate, and the last column is the
 mid-year revision of it, not a fresh year's budget.
 
+**2026-27 is titled "INTERIM BUDGET 2026-2027" on its own cover page** — a
+third document title, distinct from both "BUDGET ESTIMATE `<year>`" and
+"REVISED BUDGET ESTIMATE `<year>`". Despite the different title, it was
+confirmed (not assumed) to follow the **standard** column layout above, not
+the RBE one: its `budget_estimate_py` column sums to exactly 466,887,779,
+identical to document 2025-26's own current-year `budget_amount` total —
+the same relationship every ordinary (non-RBE) document has with the one
+before it. So this is a genuinely fresh Budget Estimate for 2026-27 (an
+"Interim" one, presented ahead of the full budget — a distinct concept from
+a mid-year *revision* of an already-published estimate), not a second RBE
+edition. No special-casing was needed for it in `consolidate.py`.
+
 ## 3. Three distinct source-PDF templates/encodings
 
 - **2015-16 through 2022-23**: bilingual PDFs where the Tamil text is
@@ -51,7 +65,7 @@ mid-year revision of it, not a fresh year's budget.
   codepoints, not real Tamil Unicode). Column x-positions, D.P. Code digit
   width (4 vs 5 digits), and cell-merging behavior all shift at least once
   within this span.
-- **2023-24 through 2025-26**: a different template using real Unicode
+- **2023-24 through 2026-27**: a different template using real Unicode
   Tamil, an image-only cover page before the actual metadata page, and a
   different scheme-category vocabulary ("State's Expenditure" instead of
   "Non-Plan" — India-wide, the Plan/Non-Plan classification was retired
@@ -64,7 +78,7 @@ Every Major Head's summary section in these documents prints several total
 variants: `TOTAL MAJOR HEAD`, `TOTAL NET MAJOR HEAD`, `TOTAL GROSS MAJOR
 HEAD`, `ADD - RECOVERIES`. This dataset uses **`TOTAL NET MAJOR HEAD`**
 (Charged + Voted, current-year figure) as the reference for every single
-year, verified against every major head of all 11 editions. This was a
+year, verified against every major head of all 12 editions. This was a
 deliberate choice for consistency: plain `TOTAL MAJOR HEAD` prints the same
 figure as NET through 2020-21, but from 2021-22 onward it excludes
 Deduct-Recoveries lines and stops matching the page-1 summary — so NET is
@@ -96,7 +110,7 @@ This was originally (incorrectly) written up here as a defect in the source
 documents — it isn't. It's confirmed by how closely it lines up across
 every year: the header-vs-itemized gap this note used to describe is
 explained by total recoveries almost to the rupee-thousand, in every one of
-the 11 years:
+the 12 years:
 
 | Year | Gap (header vs. NET itemized sum) | Total recoveries | Remaining, unexplained |
 |---|---:|---:|---:|
@@ -111,15 +125,16 @@ the 11 years:
 | 2023-24 | 934,824 | 934,837 | -13 |
 | 2024-25 | 897,024 | 897,037 | -13 |
 | 2025-26 | 779,057 | 779,070 | -13 |
+| 2026-27 | 844,497 | 844,510 | -13 |
 
 With recoveries added back, the Revenue/Capital/Loan/Demand Total rows (in
 each year's `Budget.xlsx` Validation sheet) now differ from the printed
-header by 13-17 rupees-thousand in 9 of the 11 years, and by a few thousand
+header by 13-17 rupees-thousand in 10 of the 12 years, and by a few thousand
 in **2016-17 (the RBE edition) and 2017-18 (the document immediately after
 it)** specifically — not both RBE editions: 2021-22, the other RBE edition,
-differs by only -15, squarely in the normal 9-year range. Genuine
-rounding-level noise, not a systemic gap. This dataset does not invent a
-number to close even that last sliver; it's shown exactly as calculated.
+differs by only -15, squarely in the normal range. Genuine rounding-level
+noise, not a systemic gap. This dataset does not invent a number to close
+even that last sliver; it's shown exactly as calculated.
 
 ## 7. Rows explicitly excluded from `budget_facts.csv`
 
@@ -141,11 +156,11 @@ any rupee figure or fails per-Major-Head validation:
   all in 2022-23 — on the first page(s) of the document, where the Major
   Head's own header line wasn't matched before its first Detailed Head row
   appeared. Left blank rather than guessed.
-- **`detailed_head` shows a trailing "Voted"/"Charged"** for 187 rows total
-  across all 11 years (e.g. "Compensation Charged" instead of
+- **`detailed_head` shows a trailing "Voted"/"Charged"** for 205 rows total
+  across all 12 years (e.g. "Compensation Charged" instead of
   "Compensation") — a bare appropriation-marker row occasionally carries its
   own D.P. Code with no separate label nearby. Combined rupee impact across
-  all 11 years: 7,787 (Rupees Thousands) out of a multi-billion-rupee
+  all 12 years: 7,804 (Rupees Thousands) out of a multi-billion-rupee
   dataset — the department, major/minor head, and amount are all still
   correct for every one of these rows; only the label text has the extra
   word attached.
@@ -193,25 +208,28 @@ follow the same convention as an ordinary year, and no amount of reasoning
 from the column labels substitutes for checking it against how the source
 documents actually get used in practice.
 
-Two of the eleven years are additionally incomplete, by construction rather
-than by omission, simply because no later document exists yet:
+2024-25 was incomplete under this rule until the 2026-27 document arrived
+(2026-07-27) — it now has all three files, `Budget Actuals.json` sourced
+from 2026-27's `accounts_amount`. Two years remain incomplete, by
+construction rather than by omission, simply because no later document
+exists yet:
 
-- **2024-25**: only `Budget Estimate.json` and `Budget Revised.json` exist (from document
-  2025-26, standard rule). Document 2026-27 (which would supply Accounts)
-  doesn't exist yet.
-- **2025-26**: only `Budget Estimate.json` exists, falling back to document
-  2025-26's own current-year figure (the only figure available for this
-  fiscal year at all, since no document 2026-27 exists). `Budget Revised.json` and
-  `Budget Actuals.json` are omitted rather than guessed.
+- **2025-26**: only `Budget Estimate.json` and `Budget Revised.json` exist
+  (from document 2026-27, standard rule — 2026-27 is not an RBE edition, see
+  §2). Document 2027-28 (which would supply Accounts) doesn't exist yet.
+- **2026-27**: only `Budget Estimate.json` exists, falling back to document
+  2026-27's own current-year figure (the only figure available for this
+  fiscal year at all, since no document 2027-28 exists). `Budget
+  Revised.json` and `Budget Actuals.json` are omitted rather than guessed.
 
 These files are built by `consolidate.py`, strictly after every input PDF
 has been parsed (it reads each year's `budget_facts.csv`, not the PDFs).
-`build_sql_db.py` then flattens all three files, for all 11 years, into the
+`build_sql_db.py` then flattens all three files, for all 12 years, into the
 `fiscal_year_summary` table of `output/budget.db`. Each year's `Budget.xlsx`
 gets matching "Estimate"/"Revised"/"Accounts" sheets alongside the JSON
 files.
 
-## 10. Fiscal-year Estimate/Revised/Accounts validation: 311/319 pass, letter-prefixed-label gap fixed
+## 10. Fiscal-year Estimate/Revised/Accounts validation: 345/353 pass, letter-prefixed-label gap fixed
 
 Since Estimate(Y)/Revised(Y)/Accounts(Y) are always literally one column of
 some source document (section 9), validating them means reconciling that
@@ -222,10 +240,12 @@ at whichever document actually supplied the figure. Results are in each
 year's `fiscal_year_validation.json` / `Budget.xlsx` "Fiscal Year
 Validation" sheet / the `fiscal_year_validation` table.
 
-**311 of 319 checks pass exactly.** The remaining 8 are all rounding-level
+**345 of 353 checks pass exactly.** The remaining 8 are all rounding-level
 (1-134 rupees-thousand), all in 2022-23's Accounts column (sourced from the
 2024-25 document) — comparable in scale to the labeling residuals in
-section 8.
+section 8. Adding the 2026-27 document (2026-07-27) added 34 new checks
+(covering 2024-25's Accounts, 2025-26's Revised, and 2026-27's own Estimate)
+and introduced no new failures.
 
 Previously, 2 rows (2015-16's "revised" and "accounts" checks) failed
 because of a genuine, narrow extraction gap: Major Head 6202 (Loans for
@@ -260,8 +280,9 @@ a Title Case word (e.g. "AB Ways and Means Advance to ..."), mirroring the
 existing digit-prefixed case, so it reaches `_handle_leaf_row()` with a
 non-empty `fragments` list instead of being dropped. A regression test
 (`test_letter_prefixed_wrapped_label_is_reassembled`, built from the actual
-2016-17 RBE document's row layout) locks this in. After the fix, all 11
-years still validate at 100% for the current-year major-head check (section
+2016-17 RBE document's row layout) locks this in. After the fix, all 12
+years (including 2026-27, added later) still validate at 100% for the
+current-year major-head check (section
 5) — the regression risk this fix was checked against — and the 6202 gap is
 gone from `fiscal_year_validation` for both the 2015-16 "revised" and
 "accounts" checks.

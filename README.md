@@ -2,7 +2,7 @@
 
 A structured, year-by-year dataset built from Tamil Nadu's published
 "Detailed Demand for Grants" budget documents for the School Education
-Department, covering financial years **2015-16 through 2025-26**.
+Department, covering financial years **2015-16 through 2026-27**.
 
 **Read [DATA_NOTES.md](DATA_NOTES.md) before using this data.** It documents
 every known caveat — including a discrepancy in the source government
@@ -16,7 +16,7 @@ input/                  Source PDFs, as published by the Government of Tamil Nad
                          mid-year Revised Budget Estimate editions — see
                          DATA_NOTES.md §2)
 output/<year>/           One folder per financial year (e.g. output/2023-2024/)
-output/budget.db         SQLite database covering all 11 years — see below
+output/budget.db         SQLite database covering all 12 years — see below
 DATA_NOTES.md            Caveats, per year and per kind — read this first
 LICENSE                  CC0 for the structured dataset (source PDFs remain Govt. of TN's own)
 ```
@@ -54,15 +54,17 @@ instead, and `Budget Revised.json` is still sourced from document Y+1 but from i
 column layout doesn't line up with the standard convention for these two
 years.
 
-The two most recent years are also incomplete, simply because no later
-document exists yet to source from: **2024-25** has only `Budget Estimate.json` and
-`Budget Revised.json` (no 2026-27 document exists yet to supply Accounts), and
-**2025-26** has only `Budget Estimate.json` (no 2026-27 document exists yet at
-all). Nothing is guessed to fill these in.
+The two most recent years are incomplete, simply because no later document
+exists yet to source from: **2025-26** has only `Budget Estimate.json` and
+`Budget Revised.json` (no 2027-28 document exists yet to supply Accounts), and
+**2026-27** has only `Budget Estimate.json` (no 2027-28 document exists yet at
+all). Nothing is guessed to fill these in. (2026-27's own document, titled
+"INTERIM BUDGET 2026-2027" on its cover page, was confirmed to follow the
+standard — not RBE — column layout; see DATA_NOTES.md §2.)
 
 ### `output/budget.db` (SQLite)
 
-A single database file covering all 11 years, built by `consolidate.py` +
+A single database file covering all 12 years, built by `consolidate.py` +
 `build_sql_db.py` from the files above (not from the PDFs directly):
 
 | Table | Contents |
@@ -89,12 +91,12 @@ All amounts are in **Rupees, Thousands**, as printed in the source documents.
 
 ## Accuracy
 
-Every Major Head in every one of the 11 years reconciles **exactly** to its
+Every Major Head in every one of the 12 years reconciles **exactly** to its
 own printed *current-year* total in the source document — checked
 individually per head, not just at the demand-total level. The
 Revenue/Capital/Loan/Demand Total rows in each year's `Budget.xlsx`
 Validation sheet are within 13-17 rupees-thousand of the printed header
-figure in 9 of the 11 years, and by a few thousand in 2016-17 (an RBE
+figure in 10 of the 12 years, and by a few thousand in 2016-17 (an RBE
 edition) and 2017-18 (the document right after it) specifically — not both
 RBE editions; 2021-22, the other one, is a normal -15 — genuine
 rounding-level noise once recoveries are accounted for on a like-for-like
@@ -102,7 +104,7 @@ basis. See [DATA_NOTES.md](DATA_NOTES.md) §6 for the full evidence.
 
 The Estimate/Revised/Accounts consolidation (above) is validated the same
 way, per major head, against whichever document actually supplied each
-figure: **311 of 319** checks pass exactly. The remaining 8 are rounding-level
+figure: **345 of 353** checks pass exactly. The remaining 8 are rounding-level
 (a few rupees-thousand to 134, in 2022-23's Accounts). A previously-missing
 Detailed Head row (a "Ways and Means Advance to Sarva Shiksha Abhiyan" loan,
 Major Head 6202, worth 970,500 rupees-thousand) that had been dropped from

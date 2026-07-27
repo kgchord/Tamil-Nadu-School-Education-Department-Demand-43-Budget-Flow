@@ -1,0 +1,90 @@
+[
+  {
+    "major_head": "2051",
+    "major_head_name": "PUBLIC SERVICE COMMISSION",
+    "accounts_amount": 317745,
+    "budget_estimate_py": 514159,
+    "revised_estimate_py": 509386,
+    "printed_total": 517069
+  },
+  {
+    "major_head": "2059",
+    "major_head_name": "PUBLIC WORKS",
+    "accounts_amount": 1989541,
+    "budget_estimate_py": 2010500,
+    "revised_estimate_py": 2010500,
+    "printed_total": 2010500
+  },
+  {
+    "major_head": "2202",
+    "major_head_name": "GENERAL EDUCATION",
+    "accounts_amount": 367073953,
+    "budget_estimate_py": 444226607,
+    "revised_estimate_py": 408225881,
+    "printed_total": 462288826
+  },
+  {
+    "major_head": "2204",
+    "major_head_name": "SPORTS AND YOUTH SERVICES",
+    "accounts_amount": 117041,
+    "budget_estimate_py": 3319,
+    "revised_estimate_py": 9051,
+    "printed_total": 3300
+  },
+  {
+    "major_head": "2205",
+    "major_head_name": "ART AND CULTURE",
+    "accounts_amount": 4022308,
+    "budget_estimate_py": 5189927,
+    "revised_estimate_py": 2697395,
+    "printed_total": 4927474
+  },
+  {
+    "major_head": "2225",
+    "major_head_name": "WELFARE OF SCHEDULED CASTE, SCHEDULED TRIBES, OTHER BACKWARD CLASSES AND MINORITIES",
+    "accounts_amount": 3269260,
+    "budget_estimate_py": 3640951,
+    "revised_estimate_py": 3279805,
+    "printed_total": 3417263
+  },
+  {
+    "major_head": "2235",
+    "major_head_name": "SOCIAL SECURITY AND WELFARE",
+    "accounts_amount": 32447,
+    "budget_estimate_py": 37120,
+    "revised_estimate_py": 55170,
+    "printed_total": 39470
+  },
+  {
+    "major_head": "2251",
+    "major_head_name": "SECRETARIAT - SOCIAL SERVICES",
+    "accounts_amount": 152171,
+    "budget_estimate_py": 158168,
+    "revised_estimate_py": 163360,
+    "printed_total": 172453
+  },
+  {
+    "major_head": "4070",
+    "major_head_name": "CAPITAL OUTLAY ON OTHER ADMINISTRATIVE SERVICES",
+    "accounts_amount": 0,
+    "budget_estimate_py": 0,
+    "revised_estimate_py": 0,
+    "printed_total": 6
+  },
+  {
+    "major_head": "4202",
+    "major_head_name": "CAPITAL OUTLAY ON EDUCATION, SPORTS, ART AND CULTURE",
+    "accounts_amount": 10024666,
+    "budget_estimate_py": 11097028,
+    "revised_estimate_py": 14182139,
+    "printed_total": 11102920
+  },
+  {
+    "major_head": "7610",
+    "major_head_name": "LOANS TO GOVERNMENT SERVANTS ETC.",
+    "accounts_amount": 6309,
+    "budget_estimate_py": 10000,
+    "revised_estimate_py": 12000,
+    "printed_total": 12000
+  }
+]

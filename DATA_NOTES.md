@@ -156,14 +156,18 @@ any rupee figure or fails per-Major-Head validation:
   all in 2022-23 — on the first page(s) of the document, where the Major
   Head's own header line wasn't matched before its first Detailed Head row
   appeared. Left blank rather than guessed.
-- **`detailed_head` shows a trailing "Voted"/"Charged"** for 205 rows total
+- **`detailed_head` shows a trailing "Voted"/"Charged"** for 169 rows total
   across all 12 years (e.g. "Compensation Charged" instead of
   "Compensation") — a bare appropriation-marker row occasionally carries its
-  own D.P. Code with no separate label nearby. Combined rupee impact across
-  all 12 years: 7,804 (Rupees Thousands) out of a multi-billion-rupee
-  dataset — the department, major/minor head, and amount are all still
-  correct for every one of these rows; only the label text has the extra
-  word attached.
+  own D.P. Code with no separate label nearby. Combined current-year-column
+  rupee impact across all 12 years: 7,777 (Rupees Thousands) out of a
+  multi-billion-rupee dataset — the department, major/minor head, and amount
+  are all still correct for every one of these rows; only the label text has
+  the extra word attached. (Re-measured 2026-07-31 against the count
+  previously documented here, 205/7,804 — the difference predates and is
+  unrelated to the §11 fix backport: this count is byte-identical before and
+  after that update, so the number here had simply drifted stale since it
+  was last measured, likely from the 2026-27 document being added.)
 
 ## 9. Per-fiscal-year Estimate/Revised/Accounts (`Budget Estimate.json`/`Budget Revised.json`/`Budget Actuals.json`)
 
@@ -286,3 +290,115 @@ current-year major-head check (section
 5) — the regression risk this fix was checked against — and the 6202 gap is
 gone from `fiscal_year_validation` for both the 2015-16 "revised" and
 "accounts" checks.
+
+## 11. Seven shared-pipeline defects backported from sibling departments (2026-07-31)
+
+This dataset shares its parsing code (`src/utils.py`, `src/metadata.py`,
+`src/budget_extractor.py`) with several other Tamil Nadu department budget
+builds. This department's copy predates the department-split project and
+was, until this update, still running the **original, pre-fix** version of
+that shared code — none of the defects below had been ported here yet, even
+though the letter-prefixed-label fix in §10 above (which is specific to this
+department's own extraction gap, not shared code) was already in place.
+
+Seven distinct defects, found and fixed independently across other
+departments' builds over several sessions, were merged into one canonical
+`budget_extractor.py`/`utils.py`/`metadata.py`, verified to contain the exact
+union of all seven fixes with nothing lost or duplicated, confirmed against
+the (department-agnostic) 35-test suite shared across all departments, and
+then ported into this copy:
+
+1. **Page-footer misread as an amount-bearing row.** The bare printed page
+   number at the bottom margin was sometimes read as an unrecognized
+   amount-bearing row, spuriously resetting the Detailed-Head/Object-Head
+   indentation baseline and double-counting the next page's first row into
+   its parent's total.
+2. **Ghost Tamil-script fragments mistaken for amounts.** A bold-overlay
+   rendering quirk in the repeated page banner occasionally split Tamil
+   glyphs into extra text runs that landed in the value-column band and were
+   read as real amounts, with the same double-counting effect.
+3. **Page-1 summary table's Voted-row totals misread.** Some editions print
+   one of the Voted row's four figures a few points below the rest — past
+   the row-grouping tolerance — dropping that figure and reading the
+   following (unrelated) Charged row's totals in its place.
+4. **Repeated page banner's demand-number cell misread as a new Detailed
+   Head.** The banner's demand-number cell sometimes prints a short,
+   duplicate, pure-digit fragment landing inside the *label* column's
+   x-range; the old check only required a label row to *start* with a digit,
+   so a bare "43 43" satisfied it and got pushed as if it started a new
+   Detailed Head, corrupting the indentation baseline that follows.
+5. **A Minor Head's first Detailed Head misidentified as a second Minor
+   Head header.** Right after a scheme_type declaration, a 3-digit
+   Detailed-Head label satisfied the same "no active baseline yet" check as
+   a genuine new Minor Head, corrupting the tracked minor_head and resetting
+   the baseline a second time, double-counting the following Object Head.
+6. **Repeated page banner's connecting hyphen misread as a real row.** The
+   banner's Tamil department name is printed as two phrases joined by a
+   literal "-"; the same bold-overlay quirk as fix #2 sometimes splits that
+   hyphen into its own text run landing in the value-column band, which
+   can't be filtered as noise the way other ghost fragments can (a bare "-"
+   also means a real "nil" amount), double-counting a page-final aggregate's
+   already-counted child.
+7. **Bare "00"-suffixed Charged/Voted aggregate rows with no baseline.** A
+   bare aggregate row with a "00"-suffixed object code has no label
+   position of its own to seed the indentation baseline, so its Object Head
+   children establish their own baseline instead and get kept as if they
+   were independent Detailed Heads, double-counting money already summed
+   into the aggregate.
+
+**Verification for this department's own 12 PDFs.** All 35 tests pass. The
+whole 12-year pipeline (`parser.py` on every `input/*.pdf`, then
+`consolidate.py`, then `build_sql_db.py`) was re-run end to end. Compared
+row-by-row against the pre-fix output:
+
+- `metadata.json` and `major_head_totals.json` are byte-identical, for
+  every one of the 12 years.
+- `budget_facts.csv` is byte-identical for 11 of the 12 years. **No rupee
+  amount changed anywhere** — every one of the 7,303 total budget_facts rows
+  across all 12 years carries the same four year-column figures before and
+  after.
+- `fiscal_year_validation`: unchanged at **345 PASS / 8 FAIL** (the 8 are
+  the pre-existing 2022-23 Accounts rounding residuals described in §10
+  above, unrelated to any of these 7 fixes).
+
+In short: unlike some sibling departments (which each needed 3-4 of these
+seven fixes to visibly change their output), none of the seven defects
+above happened to be triggered by this department's specific page layouts
+and page-break positions in a way that changed any extracted figure. That
+doesn't make the fixes unnecessary here — the underlying code paths are
+identical and the same defect classes remain live latent risks for future
+editions of this document — it just means this department's 12 documents
+didn't happen to hit any of them edge-on.
+
+**One pre-existing (not newly introduced) side effect surfaced by fix #4,
+in 2022-23 only.** `budget_extractor.py` has a long-standing, separate
+fallback (`HierarchyState.append_continuation`, unrelated to any of the 7
+fixes above and present in the original pre-fix code too) that glues an
+unrecognized label-band row onto whichever hierarchy field — major/sub
+major/minor head name — was most recently opened, on the assumption that
+anything reaching that fallback is a genuine wrapped header-name
+continuation. Across the other 11 years, this same fallback already glues
+repeated-page-banner text (e.g. "DEMAND 43 SCHOOL EDUCATION DEPARTMENT")
+onto a `minor_head_name` whenever a Minor Head's declaration happens to
+wrap right up to a page break — 119 rows total, present identically before
+and after this update, confirmed via direct byte diff of the affected
+files. Before fix #4, the *same* banner text on this exact page-break
+pattern in 2022-23 was (by coincidence, not by design) swallowed instead by
+the very bug fix #4 corrects — the banner's leading pure-digit fragment
+("43 43") was wrongly read as starting a *new* Detailed Head label, so the
+banner ended up buffered into a doomed label instead of the minor head
+name, and silently dropped with a "has no amount, skipped" warning. Fix #4
+correctly stops treating that digit fragment as a new label, which routes
+the banner text back into the pre-existing `append_continuation` fallback
+instead — adding **3 rows** (in `output/2022-2023/budget_facts.csv`, minor
+heads 102 and 200) where `minor_head_name` now carries trailing banner
+noise it didn't carry before. **No rupee amount is affected** — all three
+rows carry identical accounts/estimate/revised/budget figures before and
+after (confirmed by diff). This is a real, pre-existing gap in
+`append_continuation` (it doesn't recognize a page-banner row for what it
+is), not a defect in fix #4 itself or in any of the other 6 fixes;
+`fiscal_year_validation`'s PASS/FAIL counts are unaffected. Left unfixed
+here as out of scope for this backport (which ports only the seven
+already-verified fixes above) — a reasonable 8th candidate for a future
+shared-pipeline fixing round, likely latent in other departments' copies
+too.

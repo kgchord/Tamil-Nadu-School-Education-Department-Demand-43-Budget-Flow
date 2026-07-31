@@ -111,6 +111,24 @@ Major Head 6202, worth 970,500 rupees-thousand) that had been dropped from
 both the 2016-17 and 2017-18 documents' extraction has since been fixed —
 see [DATA_NOTES.md](DATA_NOTES.md) §10 for the root cause and the fix.
 
+**Extraction bugs found and fixed (7, ported from sibling departments'
+builds, 2026-07-31).** This dataset shares its parsing code (`src/utils.py`,
+`src/metadata.py`, `src/budget_extractor.py`) with several other Tamil Nadu
+department budget builds. Seven defects found and fixed independently
+across those builds — page-footer rows and ghost Tamil-script/banner
+fragments mistaken for real amounts, a page-1 summary row misread across a
+split visual row, a repeated-banner digit fragment and a post-scheme-type
+Detailed Head each misidentified as a new header, and bare "00"-suffixed
+Charged/Voted aggregates losing their indentation baseline — were merged
+into one canonical, verified copy of the shared code and backported here.
+All 35 tests pass, and the full 12-year pipeline was re-run: no rupee
+amount changed anywhere and `fiscal_year_validation` is unchanged at
+345/353. Unlike some sibling departments, none of the seven defects
+happened to be triggered by this department's specific page layouts in a
+way that changed any figure — see [DATA_NOTES.md](DATA_NOTES.md) §11 for
+the full list, the verification method, and one small pre-existing
+label-text side effect (no amounts affected) it surfaced in 2022-23.
+
 ## License
 
 The structured dataset (everything in `output/`) is released under
